@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ResearchExl Hub | Market Research Excellence Platform</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- ===== TOP BAR ===== -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <span><i class="fas fa-envelope"></i> researchexl@gmail.com</span>
+    <span><i class="fas fa-phone"></i> +971 (0) 52-6316330</span>
+    <span class="topbar-badge"><i class="fas fa-shield-alt"></i> Trusted by 3,500+ Research Firms Worldwide</span>
+  </div>
+</div>
+
+<!-- ===== NAVBAR ===== -->
+<header class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="logo">
+      <span class="logo-icon"><i class="fas fa-chart-pie"></i></span>
+      <div class="logo-text">
+        <span class="logo-main">ResearchExl</span>
+        <span class="logo-sub">HUB</span>
+      </div>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-link active">Home</a>
+      <div class="nav-dropdown">
+        <a href="#" class="nav-link dropdown-toggle">Research Methods <i class="fas fa-chevron-down"></i></a>
+        <div class="dropdown-menu">
+          <a href="quantitative.html"><i class="fas fa-chart-bar"></i> Quantitative Research</a>
+          <a href="qualitative.html"><i class="fas fa-comments"></i> Qualitative Research</a>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <a href="#" class="nav-link dropdown-toggle">Guidelines <i class="fas fa-chevron-down"></i></a>
+        <div class="dropdown-menu">
+          <a href="project-management.html"><i class="fas fa-tasks"></i> Project Management</a>
+          <a href="data-collection.html"><i class="fas fa-database"></i> Data Collection & Questionnaire</a>
+          <a href="tools-techniques.html"><i class="fas fa-tools"></i> Tools & Techniques</a>
+        </div>
+      </div>
+      <a href="#resources" class="nav-link">Resources</a>
+      <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    <button class="nav-cta" onclick="window.location.href='quantitative.html'">Get Started <i class="fas fa-arrow-right"></i></button>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero">
+  <div class="hero-bg-shapes">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge"><i class="fas fa-star"></i> The #1 Platform for Market Researchers</div>
+    <h1 class="hero-title">
+      Your Complete Market Research<br/>
+      <span class="gradient-text">Intelligence Hub</span>
+    </h1>
+    <p class="hero-subtitle">
+      From quantitative surveys to qualitative insights — access professional frameworks, methodologies, guidelines, and tools built exclusively for market research professionals and survey companies.
+    </p>
+    <div class="hero-actions">
+      <a href="quantitative.html" class="btn btn-primary"><i class="fas fa-chart-bar"></i> Quantitative Research</a>
+      <a href="qualitative.html" class="btn btn-outline"><i class="fas fa-comments"></i> Qualitative Research</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-number">500+</span><span class="stat-label">Research Templates</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-number">120+</span><span class="stat-label">Methodologies</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-number">3,500+</span><span class="stat-label">Research Firms</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-number">98%</span><span class="stat-label">Client Satisfaction</span></div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-card-floating card-1">
+      <i class="fas fa-chart-line"></i>
+      <div>
+        <strong>Survey Response Rate</strong>
+        <span>+42% with optimized design</span>
+      </div>
+    </div>
+    <div class="hero-card-floating card-2">
+      <i class="fas fa-users"></i>
+      <div>
+        <strong>Focus Group Insights</strong>
+        <span>Real-time analysis tools</span>
+      </div>
+    </div>
+    <div class="hero-dashboard">
+      <div class="dash-header">
+        <span class="dash-dot red"></span>
+        <span class="dash-dot yellow"></span>
+        <span class="dash-dot green"></span>
+        <span class="dash-title">Research Dashboard</span>
+      </div>
+      <div class="dash-chart">
+        <div class="bar-group">
+          <div class="bar-label">Brand Awareness</div>
+          <div class="bar-track"><div class="bar-fill" style="width:78%;background:#4f46e5;"></div></div>
+          <span>78%</span>
+        </div>
+        <div class="bar-group">
+          <div class="bar-label">Customer Sat.</div>
+          <div class="bar-track"><div class="bar-fill" style="width:85%;background:#06b6d4;"></div></div>
+          <span>85%</span>
+        </div>
+        <div class="bar-group">
+          <div class="bar-label">NPS Score</div>
+          <div class="bar-track"><div class="bar-fill" style="width:62%;background:#8b5cf6;"></div></div>
+          <span>62%</span>
+        </div>
+        <div class="bar-group">
+          <div class="bar-label">Market Share</div>
+          <div class="bar-track"><div class="bar-fill" style="width:45%;background:#10b981;"></div></div>
+          <span>45%</span>
+        </div>
+      </div>
+      <div class="dash-footer">
+        <span><i class="fas fa-circle" style="color:#10b981;font-size:8px;"></i> Live Data</span>
+        <span>n = 1,240 respondents</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TICKER ===== -->
+<div class="ticker-wrap">
+  <div class="ticker-track">
+    <span>📊 Quantitative Research</span>
+    <span>💬 Focus Groups</span>
+    <span>📋 Survey Design</span>
+    <span>🔍 Ethnography</span>
+    <span>📈 Statistical Analysis</span>
+    <span>🎯 Conjoint Analysis</span>
+    <span>📉 Regression Models</span>
+    <span>🗂️ Thematic Analysis</span>
+    <span>🤖 AI-Powered Insights</span>
+    <span>📝 Discussion Guides</span>
+    <span>🧮 Sample Sizing</span>
+    <span>🌐 Online Surveys</span>
+    <span>📊 Quantitative Research</span>
+    <span>💬 Focus Groups</span>
+    <span>📋 Survey Design</span>
+    <span>🔍 Ethnography</span>
+    <span>📈 Statistical Analysis</span>
+    <span>🎯 Conjoint Analysis</span>
+  </div>
+</div>
+
+<!-- ===== SECTION NAVIGATOR ===== -->
+<section class="section-nav" id="sections">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-tag">What We Cover</p>
+      <h2>Everything a Market Researcher Needs</h2>
+      <p class="section-desc">Comprehensive frameworks, methodologies, and professional tools organized for research efficiency.</p>
+    </div>
+    <div class="nav-cards-grid">
+      <a href="quantitative.html" class="nav-card quant">
+        <div class="nav-card-icon"><i class="fas fa-chart-bar"></i></div>
+        <h3>Quantitative Research</h3>
+        <p>Surveys, statistical analysis, sampling methods, hypothesis testing, data modeling, and more.</p>
+        <ul class="nav-card-list">
+          <li><i class="fas fa-check-circle"></i> Survey Design & Scaling</li>
+          <li><i class="fas fa-check-circle"></i> Statistical Testing</li>
+          <li><i class="fas fa-check-circle"></i> Conjoint & MaxDiff</li>
+          <li><i class="fas fa-check-circle"></i> Data Visualization</li>
+        </ul>
+        <span class="nav-card-cta">Explore <i class="fas fa-arrow-right"></i></span>
+      </a>
+
+      <a href="qualitative.html" class="nav-card qual">
+        <div class="nav-card-icon"><i class="fas fa-comments"></i></div>
+        <h3>Qualitative Research</h3>
+        <p>Focus groups, in-depth interviews, ethnography, discussion guides, and thematic analysis.</p>
+        <ul class="nav-card-list">
+          <li><i class="fas fa-check-circle"></i> Focus Group Design</li>
+          <li><i class="fas fa-check-circle"></i> IDI Frameworks</li>
+          <li><i class="fas fa-check-circle"></i> Ethnographic Studies</li>
+          <li><i class="fas fa-check-circle"></i> Thematic Coding</li>
+        </ul>
+        <span class="nav-card-cta">Explore <i class="fas fa-arrow-right"></i></span>
+      </a>
+
+      <a href="project-management.html" class="nav-card pm">
+        <div class="nav-card-icon"><i class="fas fa-tasks"></i></div>
+        <h3>Project Management</h3>
+        <p>End-to-end research project planning, timelines, stakeholder management, and quality control.</p>
+        <ul class="nav-card-list">
+          <li><i class="fas fa-check-circle"></i> Research Briefs</li>
+          <li><i class="fas fa-check-circle"></i> Timeline Planning</li>
+          <li><i class="fas fa-check-circle"></i> Vendor Management</li>
+          <li><i class="fas fa-check-circle"></i> Quality Assurance</li>
+        </ul>
+        <span class="nav-card-cta">Explore <i class="fas fa-arrow-right"></i></span>
+      </a>
+
+      <a href="data-collection.html" class="nav-card dc">
+        <div class="nav-card-icon"><i class="fas fa-database"></i></div>
+        <h3>Data Collection & Questionnaire</h3>
+        <p>Questionnaire design principles, fielding strategies, panel management, and data quality.</p>
+        <ul class="nav-card-list">
+          <li><i class="fas fa-check-circle"></i> Question Types & Flow</li>
+          <li><i class="fas fa-check-circle"></i> Fielding Strategies</li>
+          <li><i class="fas fa-check-circle"></i> Panel Recruitment</li>
+          <li><i class="fas fa-check-circle"></i> Data Cleaning</li>
+        </ul>
+        <span class="nav-card-cta">Explore <i class="fas fa-arrow-right"></i></span>
+      </a>
+
+      <a href="tools-techniques.html" class="nav-card tt">
+        <div class="nav-card-icon"><i class="fas fa-tools"></i></div>
+        <h3>Tools & Techniques</h3>
+        <p>Software reviews, analytical frameworks, AI tools, and best-practice techniques for modern research.</p>
+        <ul class="nav-card-list">
+          <li><i class="fas fa-check-circle"></i> Survey Platforms</li>
+          <li><i class="fas fa-check-circle"></i> Analysis Software</li>
+          <li><i class="fas fa-check-circle"></i> AI Research Tools</li>
+          <li><i class="fas fa-check-circle"></i> Reporting Frameworks</li>
+        </ul>
+        <span class="nav-card-cta">Explore <i class="fas fa-arrow-right"></i></span>
+      </a>
+
+      <div class="nav-card resource-card">
+        <div class="nav-card-icon"><i class="fas fa-book-open"></i></div>
+        <h3>Quick Reference Library</h3>
+        <p>Cheat sheets, formula banks, glossary, and ready-to-use templates for immediate use.</p>
+        <ul class="nav-card-list">
+          <li><i class="fas fa-check-circle"></i> Formula Reference</li>
+          <li><i class="fas fa-check-circle"></i> Glossary of Terms</li>
+          <li><i class="fas fa-check-circle"></i> Research Templates</li>
+          <li><i class="fas fa-check-circle"></i> Best Practice Guides</li>
+        </ul>
+        <span class="nav-card-cta" onclick="document.getElementById('resources').scrollIntoView({behavior:'smooth'})">Explore <i class="fas fa-arrow-right"></i></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== METHODOLOGY COMPARISON ===== -->
+<section class="method-compare" id="compare">
+  <div class="container">
+    <div class="section-header light">
+      <p class="section-tag">Core Methodologies</p>
+      <h2>Quantitative vs Qualitative Research</h2>
+      <p class="section-desc">Understanding when to use each approach is fundamental to research excellence.</p>
+    </div>
+    <div class="compare-grid">
+      <div class="compare-col quant-col">
+        <div class="compare-header">
+          <i class="fas fa-chart-bar"></i>
+          <h3>Quantitative</h3>
+          <p>Measure & Quantify</p>
+        </div>
+        <div class="compare-items">
+          <div class="compare-item"><i class="fas fa-check"></i><div><strong>Numbers-driven</strong><p>Statistical data, percentages, measurable outcomes</p></div></div>
+          <div class="compare-item"><i class="fas fa-check"></i><div><strong>Large sample sizes</strong><p>Statistically representative samples (n ≥ 400 typical)</p></div></div>
+          <div class="compare-item"><i class="fas fa-check"></i><div><strong>Structured data collection</strong><p>Surveys, polls, experiments, observational counts</p></div></div>
+          <div class="compare-item"><i class="fas fa-check"></i><div><strong>Objective analysis</strong><p>Regression, ANOVA, cross-tabulation, factor analysis</p></div></div>
+          <div class="compare-item"><i class="fas fa-check"></i><div><strong>Generalizable results</strong><p>Findings can be projected to the target population</p></div></div>
+        </div>
+        <a href="quantitative.html" class="btn btn-primary" style="margin-top:1.5rem;">Learn More <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="compare-vs"><span>VS</span></div>
+      <div class="compare-col qual-col">
+        <div class="compare-header">
+          <i class="fas fa-comments"></i>
+          <h3>Qualitative</h3>
+          <p>Explore & Understand</p>
+        </div>
+        <div class="compare-items">
+          <div class="compare-item"><i class="fas fa-check"></i><div><strong>Insights-driven</strong><p>Narratives, themes, behaviors, motivations</p></div></div>
+          <div class="compare-item"><i class="fas fa-check"></i><div><strong>Small sample sizes</strong><p>Purposive sampling, saturation-based (n = 6–30 typical)</p></div></div>
+          <div class="compare-item"><i class="fas fa-check"></i><div><strong>Flexible data collection</strong><p>Focus groups, IDIs, ethnography, observation</p></div></div>
+          <div class="compare-item"><i class="fas fa-check"></i><div><strong>Interpretive analysis</strong><p>Thematic coding, grounded theory, discourse analysis</p></div></div>
+          <div class="compare-item"><i class="fas fa-check"></i><div><strong>Exploratory findings</strong><p>Generates hypotheses and deep contextual understanding</p></div></div>
+        </div>
+        <a href="qualitative.html" class="btn btn-outline-dark" style="margin-top:1.5rem;">Learn More <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+    <!-- Decision Matrix -->
+    <div class="decision-matrix">
+      <h3><i class="fas fa-compass"></i> Which Method Should You Use?</h3>
+      <div class="matrix-grid">
+        <div class="matrix-item"><span class="q">Exploring a new market?</span><span class="a qual-badge">Qualitative</span></div>
+        <div class="matrix-item"><span class="q">Measuring brand awareness?</span><span class="a quant-badge">Quantitative</span></div>
+        <div class="matrix-item"><span class="q">Understanding motivations?</span><span class="a qual-badge">Qualitative</span></div>
+        <div class="matrix-item"><span class="q">Sizing market opportunity?</span><span class="a quant-badge">Quantitative</span></div>
+        <div class="matrix-item"><span class="q">Testing messaging concepts?</span><span class="a both-badge">Both</span></div>
+        <div class="matrix-item"><span class="q">Tracking metrics over time?</span><span class="a quant-badge">Quantitative</span></div>
+        <div class="matrix-item"><span class="q">Product development?</span><span class="a both-badge">Both</span></div>
+        <div class="matrix-item"><span class="q">Customer journey mapping?</span><span class="a qual-badge">Qualitative</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== RESEARCH PROCESS TIMELINE ===== -->
+<section class="process-section" id="process">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-tag">Research Lifecycle</p>
+      <h2>The Market Research Process</h2>
+      <p class="section-desc">A structured approach to delivering high-quality, actionable market insights.</p>
+    </div>
+    <div class="process-timeline">
+      <div class="process-step">
+        <div class="step-icon" style="background:#4f46e5;"><i class="fas fa-bullseye"></i></div>
+        <div class="step-content">
+          <span class="step-num">01</span>
+          <h4>Define Objectives</h4>
+          <p>Establish business questions, KPIs, research hypotheses, and scope of the study.</p>
+          <a href="project-management.html">Guidelines →</a>
+        </div>
+      </div>
+      <div class="process-connector"></div>
+      <div class="process-step">
+        <div class="step-icon" style="background:#7c3aed;"><i class="fas fa-map"></i></div>
+        <div class="step-content">
+          <span class="step-num">02</span>
+          <h4>Research Design</h4>
+          <p>Select methodology (quant/qual/mixed), sampling strategy, and data collection method.</p>
+          <a href="quantitative.html">Guidelines →</a>
+        </div>
+      </div>
+      <div class="process-connector"></div>
+      <div class="process-step">
+        <div class="step-icon" style="background:#0891b2;"><i class="fas fa-file-alt"></i></div>
+        <div class="step-content">
+          <span class="step-num">03</span>
+          <h4>Instrument Design</h4>
+          <p>Build questionnaires, discussion guides, and screening criteria with best practices.</p>
+          <a href="data-collection.html">Guidelines →</a>
+        </div>
+      </div>
+      <div class="process-connector"></div>
+      <div class="process-step">
+        <div class="step-icon" style="background:#059669;"><i class="fas fa-satellite-dish"></i></div>
+        <div class="step-content">
+          <span class="step-num">04</span>
+          <h4>Data Collection</h4>
+          <p>Field the survey or conduct sessions with quality control and real-time monitoring.</p>
+          <a href="data-collection.html">Guidelines →</a>
+        </div>
+      </div>
+      <div class="process-connector"></div>
+      <div class="process-step">
+        <div class="step-icon" style="background:#d97706;"><i class="fas fa-cogs"></i></div>
+        <div class="step-content">
+          <span class="step-num">05</span>
+          <h4>Analysis</h4>
+          <p>Apply statistical or thematic analysis using appropriate tools and validated frameworks.</p>
+          <a href="tools-techniques.html">Guidelines →</a>
+        </div>
+      </div>
+      <div class="process-connector"></div>
+      <div class="process-step">
+        <div class="step-icon" style="background:#dc2626;"><i class="fas fa-lightbulb"></i></div>
+        <div class="step-content">
+          <span class="step-num">06</span>
+          <h4>Reporting & Insights</h4>
+          <p>Translate findings into actionable insights, executive summaries, and recommendations.</p>
+          <a href="tools-techniques.html">Guidelines →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== QUICK REFERENCE / RESOURCES ===== -->
+<section class="resources-section" id="resources">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-tag">Quick Reference</p>
+      <h2>Essential Resources for Market Researchers</h2>
+      <p class="section-desc">Formulas, rules of thumb, and professional standards at your fingertips.</p>
+    </div>
+
+    <!-- Tabbed Resources -->
+    <div class="resource-tabs">
+      <div class="tab-buttons">
+        <button class="tab-btn active" data-tab="formulas">📐 Key Formulas</button>
+        <button class="tab-btn" data-tab="glossary">📖 Glossary</button>
+        <button class="tab-btn" data-tab="scales">📏 Rating Scales</button>
+        <button class="tab-btn" data-tab="ethics">⚖️ Ethics & Standards</button>
+      </div>
+
+      <!-- Formulas Tab -->
+      <div class="tab-pane active" id="tab-formulas">
+        <div class="formulas-grid">
+          <div class="formula-card">
+            <h4><i class="fas fa-calculator"></i> Sample Size Formula</h4>
+            <div class="formula">n = (Z² × p × q) / e²</div>
+            <p><strong>Z</strong> = Confidence level z-score (1.96 for 95%)<br/>
+            <strong>p</strong> = Expected proportion (0.5 for max variability)<br/>
+            <strong>q</strong> = 1 − p<br/>
+            <strong>e</strong> = Margin of error (0.05 for ±5%)</p>
+          </div>
+          <div class="formula-card">
+            <h4><i class="fas fa-calculator"></i> Net Promoter Score</h4>
+            <div class="formula">NPS = %Promoters − %Detractors</div>
+            <p><strong>Promoters:</strong> Score 9–10<br/>
+            <strong>Passives:</strong> Score 7–8<br/>
+            <strong>Detractors:</strong> Score 0–6<br/>
+            <strong>Benchmark:</strong> NPS above 50 = excellent</p>
+          </div>
+          <div class="formula-card">
+            <h4><i class="fas fa-calculator"></i> Customer Satisfaction (CSAT)</h4>
+            <div class="formula">CSAT = (Satisfied / Total) × 100</div>
+            <p><strong>Satisfied:</strong> Respondents scoring 4–5<br/>
+            <strong>Total:</strong> All survey respondents<br/>
+            <strong>Benchmark:</strong> CSAT above 75% = good<br/>
+            <strong>Track:</strong> Monthly/quarterly trends</p>
+          </div>
+          <div class="formula-card">
+            <h4><i class="fas fa-calculator"></i> Response Rate</h4>
+            <div class="formula">RR = (Completed / Delivered) × 100</div>
+            <p><strong>Completed:</strong> Fully finished surveys<br/>
+            <strong>Delivered:</strong> Successfully sent invitations<br/>
+            <strong>Online avg:</strong> 20–30% typical<br/>
+            <strong>B2B avg:</strong> 10–15% typical</p>
+          </div>
+          <div class="formula-card">
+            <h4><i class="fas fa-calculator"></i> Margin of Error</h4>
+            <div class="formula">MOE = Z × √(p×q/n)</div>
+            <p><strong>Z</strong> = Confidence level z-score<br/>
+            <strong>p, q</strong> = Sample proportions<br/>
+            <strong>n</strong> = Sample size<br/>
+            <strong>Target:</strong> ±5% or less for most studies</p>
+          </div>
+          <div class="formula-card">
+            <h4><i class="fas fa-calculator"></i> Cronbach's Alpha (Reliability)</h4>
+            <div class="formula">α = (k/(k−1)) × (1 − ΣVᵢ/Vₜ)</div>
+            <p><strong>k</strong> = Number of items in scale<br/>
+            <strong>Vᵢ</strong> = Variance of each item<br/>
+            <strong>Vₜ</strong> = Total variance<br/>
+            <strong>Acceptable:</strong> α ≥ 0.70</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Glossary Tab -->
+      <div class="tab-pane" id="tab-glossary">
+        <div class="glossary-search">
+          <i class="fas fa-search"></i>
+          <input type="text" id="glossarySearch" placeholder="Search terms..." onkeyup="filterGlossary()"/>
+        </div>
+        <div class="glossary-grid" id="glossaryGrid">
+          <div class="glossary-item"><dt>A/B Testing</dt><dd>A controlled experiment comparing two variants to determine which performs better on a key metric.</dd></div>
+          <div class="glossary-item"><dt>ANOVA</dt><dd>Analysis of Variance — statistical test comparing means of three or more groups to find significant differences.</dd></div>
+          <div class="glossary-item"><dt>Brand Tracker</dt><dd>A longitudinal survey study monitoring brand health metrics over time (awareness, consideration, preference).</dd></div>
+          <div class="glossary-item"><dt>CAPI</dt><dd>Computer-Assisted Personal Interviewing — an interviewer-administered survey using a laptop or tablet device.</dd></div>
+          <div class="glossary-item"><dt>CATI</dt><dd>Computer-Assisted Telephone Interviewing — telephone surveys conducted using specialized software.</dd></div>
+          <div class="glossary-item"><dt>Coding (Qualitative)</dt><dd>The process of systematically labeling segments of data with descriptive tags to facilitate pattern identification.</dd></div>
+          <div class="glossary-item"><dt>Conjoint Analysis</dt><dd>A statistical technique used to determine how consumers value different product attributes and features.</dd></div>
+          <div class="glossary-item"><dt>Cross-tabulation</dt><dd>A statistical table showing the relationship between two or more categorical variables simultaneously.</dd></div>
+          <div class="glossary-item"><dt>Discussion Guide</dt><dd>A structured outline of topics and probing questions used to facilitate qualitative research sessions.</dd></div>
+          <div class="glossary-item"><dt>Ethnography</dt><dd>A qualitative method involving extended observation of participants in their natural environment.</dd></div>
+          <div class="glossary-item"><dt>Factor Analysis</dt><dd>A technique that reduces data complexity by identifying underlying factors among observed variables.</dd></div>
+          <div class="glossary-item"><dt>Focus Group</dt><dd>A moderated group discussion (typically 6–10 participants) exploring attitudes, perceptions, and behaviors.</dd></div>
+          <div class="glossary-item"><dt>Grounded Theory</dt><dd>A qualitative methodology that generates theory from systematically collected and analyzed data.</dd></div>
+          <div class="glossary-item"><dt>Incidence Rate (IR)</dt><dd>The percentage of the population that qualifies for a research study based on screening criteria.</dd></div>
+          <div class="glossary-item"><dt>Likert Scale</dt><dd>A rating scale measuring attitudes, typically from 1 (Strongly Disagree) to 5 or 7 (Strongly Agree).</dd></div>
+          <div class="glossary-item"><dt>MaxDiff</dt><dd>Maximum Difference Scaling — a method to determine the relative importance of features or items.</dd></div>
+          <div class="glossary-item"><dt>NPS (Net Promoter Score)</dt><dd>A metric measuring customer loyalty based on likelihood to recommend (0–10 scale), calculated as % Promoters minus % Detractors.</dd></div>
+          <div class="glossary-item"><dt>Omnibus Survey</dt><dd>A multi-client survey where several companies share fieldwork costs by adding questions to a common questionnaire.</dd></div>
+          <div class="glossary-item"><dt>Panel</dt><dd>A pre-recruited pool of respondents available for ongoing research participation, often managed by a research company.</dd></div>
+          <div class="glossary-item"><dt>Quota Sampling</dt><dd>A non-probability sampling method where specific sub-group targets are set to ensure representativeness.</dd></div>
+          <div class="glossary-item"><dt>Regression Analysis</dt><dd>A statistical method examining the relationship between a dependent variable and one or more independent variables.</dd></div>
+          <div class="glossary-item"><dt>Screener</dt><dd>A short set of questions used at the start of a study to qualify or disqualify respondents based on criteria.</dd></div>
+          <div class="glossary-item"><dt>Semantic Differential</dt><dd>A scale measuring attitudes using bipolar adjective pairs (e.g., Good—Bad, Strong—Weak).</dd></div>
+          <div class="glossary-item"><dt>Thematic Analysis</dt><dd>A method for identifying, analyzing, and reporting patterns (themes) within qualitative data.</dd></div>
+          <div class="glossary-item"><dt>Triangulation</dt><dd>Using multiple methods, data sources, or analysts to cross-verify research findings and increase validity.</dd></div>
+        </div>
+      </div>
+
+      <!-- Scales Tab -->
+      <div class="tab-pane" id="tab-scales">
+        <div class="scales-grid">
+          <div class="scale-card">
+            <h4>Likert Scale (5-Point)</h4>
+            <p class="scale-use">Use for: Attitudes, satisfaction, agreement</p>
+            <div class="scale-visual">
+              <span class="s-item neg">1<br/>Strongly Disagree</span>
+              <span class="s-item neg-light">2<br/>Disagree</span>
+              <span class="s-item neutral">3<br/>Neutral</span>
+              <span class="s-item pos-light">4<br/>Agree</span>
+              <span class="s-item pos">5<br/>Strongly Agree</span>
+            </div>
+            <p class="scale-tip">💡 <strong>Pro Tip:</strong> Use 7-point for more sensitivity. Avoid 'neutral' midpoint if forced choice is needed.</p>
+          </div>
+          <div class="scale-card">
+            <h4>NPS Scale (0–10)</h4>
+            <p class="scale-use">Use for: Loyalty measurement, advocacy tracking</p>
+            <div class="scale-visual nps">
+              <span class="nps-d">0–6<br/>Detractors</span>
+              <span class="nps-p">7–8<br/>Passives</span>
+              <span class="nps-pr">9–10<br/>Promoters</span>
+            </div>
+            <p class="scale-tip">💡 <strong>Pro Tip:</strong> Always follow up NPS with an open-ended "Why?" question to capture drivers.</p>
+          </div>
+          <div class="scale-card">
+            <h4>Semantic Differential Scale</h4>
+            <p class="scale-use">Use for: Brand perception, image profiling</p>
+            <div class="scale-visual semantic">
+              <span class="sem-left">Modern</span>
+              <div class="sem-boxes">
+                <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span>
+              </div>
+              <span class="sem-right">Traditional</span>
+            </div>
+            <p class="scale-tip">💡 <strong>Pro Tip:</strong> Randomize the positive/negative poles to avoid acquiescence bias.</p>
+          </div>
+          <div class="scale-card">
+            <h4>Purchase Intent Scale</h4>
+            <p class="scale-use">Use for: Product testing, concept evaluation</p>
+            <div class="scale-visual intent">
+              <span class="i-item" style="background:#059669;">Definitely Buy</span>
+              <span class="i-item" style="background:#34d399;">Probably Buy</span>
+              <span class="i-item" style="background:#9ca3af;">Might/Might Not</span>
+              <span class="i-item" style="background:#f97316;">Probably Not</span>
+              <span class="i-item" style="background:#dc2626;">Definitely Not</span>
+            </div>
+            <p class="scale-tip">💡 <strong>Pro Tip:</strong> Use the "Top 2 Box" score (Definitely + Probably) as the headline KPI.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ethics Tab -->
+      <div class="tab-pane" id="tab-ethics">
+        <div class="ethics-grid">
+          <div class="ethics-card">
+            <div class="ethics-icon"><i class="fas fa-user-shield"></i></div>
+            <h4>Informed Consent</h4>
+            <p>Participants must be fully informed about the study's purpose, their rights, how data will be used, and must voluntarily agree before participation. Always obtain signed or digital consent forms.</p>
+            <div class="ethics-standard">MRS Code | ESOMAR | ICC Standard</div>
+          </div>
+          <div class="ethics-card">
+            <div class="ethics-icon"><i class="fas fa-lock"></i></div>
+            <h4>Data Privacy & GDPR</h4>
+            <p>Personal data must be collected lawfully, stored securely, used only for stated purposes, and deleted when no longer needed. Comply with GDPR, CCPA, and local data protection laws.</p>
+            <div class="ethics-standard">GDPR | CCPA | ISO 20252</div>
+          </div>
+          <div class="ethics-card">
+            <div class="ethics-icon"><i class="fas fa-user-secret"></i></div>
+            <h4>Anonymity & Confidentiality</h4>
+            <p>Individual responses must be kept confidential. Results should be reported at aggregate level. Never identify individual respondents without explicit permission in published findings.</p>
+            <div class="ethics-standard">ESOMAR | AMSRS | CASRO</div>
+          </div>
+          <div class="ethics-card">
+            <div class="ethics-icon"><i class="fas fa-balance-scale"></i></div>
+            <h4>Non-Deception Principle</h4>
+            <p>Research must not deceive or mislead participants about the purpose of the study. Any necessary cover stories must be fully debriefed after data collection is complete.</p>
+            <div class="ethics-standard">APA Guidelines | MRS Code</div>
+          </div>
+          <div class="ethics-card">
+            <div class="ethics-icon"><i class="fas fa-child"></i></div>
+            <h4>Vulnerable Populations</h4>
+            <p>Additional protections are required when researching children (under 16), elderly populations, or those with cognitive impairments. Parental consent is mandatory for minors.</p>
+            <div class="ethics-standard">COPPA | MRS Guidelines</div>
+          </div>
+          <div class="ethics-card">
+            <div class="ethics-icon"><i class="fas fa-check-double"></i></div>
+            <h4>Data Quality Integrity</h4>
+            <p>Researchers are obligated to report findings honestly, avoid cherry-picking data, disclose methodological limitations, and not manipulate results to meet client expectations.</p>
+            <div class="ethics-standard">ISO 20252 | ESOMAR | MRS</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== INDUSTRY BENCHMARKS ===== -->
+<section class="benchmarks-section">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-tag">Industry Standards</p>
+      <h2>Market Research Benchmarks</h2>
+      <p class="section-desc">Professional benchmarks used by leading research firms worldwide.</p>
+    </div>
+    <div class="benchmark-grid">
+      <div class="benchmark-card">
+        <div class="bm-icon"><i class="fas fa-users"></i></div>
+        <h4>Focus Group Size</h4>
+        <div class="bm-value">6–10</div>
+        <p>Participants per session. Mini groups: 4–6. Extended groups: up to 12 max.</p>
+      </div>
+      <div class="benchmark-card">
+        <div class="bm-icon"><i class="fas fa-clock"></i></div>
+        <h4>IDI Duration</h4>
+        <div class="bm-value">45–90 min</div>
+        <p>In-depth interview standard length. Online IDIs often run 45–60 minutes.</p>
+      </div>
+      <div class="benchmark-card">
+        <div class="bm-icon"><i class="fas fa-poll"></i></div>
+        <h4>Online Survey LOI</h4>
+        <div class="bm-value">12–18 min</div>
+        <p>Length of interview. Drop-off increases significantly beyond 20 minutes.</p>
+      </div>
+      <div class="benchmark-card">
+        <div class="bm-icon"><i class="fas fa-percentage"></i></div>
+        <h4>Incidence Rate</h4>
+        <div class="bm-value">≥ 20%</div>
+        <p>Minimum viable IR for cost-efficient online panel fielding. Below 10% increases costs significantly.</p>
+      </div>
+      <div class="benchmark-card">
+        <div class="bm-icon"><i class="fas fa-chart-line"></i></div>
+        <h4>Min. Sample (Quant)</h4>
+        <div class="bm-value">n = 400</div>
+        <p>Standard minimum for projectable quantitative research at 95% confidence, ±5% MOE.</p>
+      </div>
+      <div class="benchmark-card">
+        <div class="bm-icon"><i class="fas fa-star"></i></div>
+        <h4>Data Quality Threshold</h4>
+        <div class="bm-value">&lt; 5% bad</div>
+        <p>Acceptable rate of invalid/fraudulent responses after cleaning. Aim for 2–3% industry best practice.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT / CTA ===== -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p class="section-tag">Connect With Us</p>
+        <h2>Built for Research Professionals, by Research Professionals</h2>
+        <p>ResearchExl Hub is the industry's most comprehensive knowledge platform, designed specifically for market researchers, insights professionals, and survey companies.</p>
+        <div class="contact-details">
+          <div class="contact-item"><i class="fas fa-envelope"></i><div><strong>Email Us</strong><span>researchexl@gmail.com</span></div></div>
+          <div class="contact-item"><i class="fas fa-phone"></i><div><strong>Call Us</strong><span>+971 (0) 52-6316330</span></div></div>
+          <div class="contact-item"><i class="fas fa-globe"></i><div><strong>Standards Body</strong><span>ESOMAR | MRS | AMSRS Member</span></div></div>
+        </div>
+      </div>
+      <form class="contact-form" onsubmit="handleContactForm(event)">
+        <h3>Get In Touch</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" placeholder="Jane" required/>
+          </div>
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" placeholder="Smith" required/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="jane@researchco.com" required/>
+        </div>
+        <div class="form-group">
+          <label>Company / Organization</label>
+          <input type="text" placeholder="Your Research Firm"/>
+        </div>
+        <div class="form-group">
+          <label>Area of Interest</label>
+          <select>
+            <option>Quantitative Research</option>
+            <option>Qualitative Research</option>
+            <option>Project Management</option>
+            <option>Data Collection</option>
+            <option>Tools & Techniques</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea placeholder="Tell us about your research needs..." rows="4"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Send Message <i class="fas fa-paper-plane"></i></button>
+        <div class="form-success" id="formSuccess" style="display:none;">
+          <i class="fas fa-check-circle"></i> Thank you! We'll be in touch shortly.
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo" style="margin-bottom:1rem;">
+          <span class="logo-icon"><i class="fas fa-chart-pie"></i></span>
+          <div class="logo-text">
+            <span class="logo-main">ResearchExl</span>
+            <span class="logo-sub">HUB</span>
+          </div>
+        </a>
+        <p>The exclusive knowledge platform for market research professionals and survey companies worldwide.</p>
+        <div class="footer-badges">
+          <span class="badge-item">ESOMAR Member</span>
+          <span class="badge-item">MRS Certified</span>
+          <span class="badge-item">ISO 20252</span>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Research Methods</h5>
+        <ul>
+          <li><a href="quantitative.html">Quantitative Research</a></li>
+          <li><a href="qualitative.html">Qualitative Research</a></li>
+          <li><a href="quantitative.html#surveys">Survey Design</a></li>
+          <li><a href="qualitative.html#focus-groups">Focus Groups</a></li>
+          <li><a href="qualitative.html#idi">In-Depth Interviews</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Guidelines</h5>
+        <ul>
+          <li><a href="project-management.html">Project Management</a></li>
+          <li><a href="data-collection.html">Data Collection</a></li>
+          <li><a href="data-collection.html#questionnaire">Questionnaire Design</a></li>
+          <li><a href="tools-techniques.html">Tools & Techniques</a></li>
+          <li><a href="#resources">Ethics & Standards</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Standards Bodies</h5>
+        <ul>
+          <li><a href="#" target="_blank">ESOMAR</a></li>
+          <li><a href="#" target="_blank">MRS (UK)</a></li>
+          <li><a href="#" target="_blank">AMSRS (Australia)</a></li>
+          <li><a href="#" target="_blank">CASRO (US)</a></li>
+          <li><a href="#" target="_blank">ISO 20252</a></li>
+          </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 ResearchExl Hub. All rights reserved. Built exclusively for market research professionals.</p>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

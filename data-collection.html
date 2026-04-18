@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Data Collection & Questionnaire | ResearchPro Hub</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <span><i class="fas fa-envelope"></i> info@researchprohub.com</span>
+    <span><i class="fas fa-phone"></i> +1 (800) 555-RESEARCH</span>
+    <span class="topbar-badge"><i class="fas fa-shield-alt"></i> Trusted by 3,500+ Research Firms Worldwide</span>
+  </div>
+</div>
+
+<header class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="logo">
+      <span class="logo-icon"><i class="fas fa-chart-pie"></i></span>
+      <div class="logo-text">
+        <span class="logo-main">ResearchPro</span>
+        <span class="logo-sub">HUB</span>
+      </div>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-link">Home</a>
+      <div class="nav-dropdown">
+        <a href="#" class="nav-link dropdown-toggle">Research Methods <i class="fas fa-chevron-down"></i></a>
+        <div class="dropdown-menu">
+          <a href="quantitative.html"><i class="fas fa-chart-bar"></i> Quantitative Research</a>
+          <a href="qualitative.html"><i class="fas fa-comments"></i> Qualitative Research</a>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <a href="#" class="nav-link active dropdown-toggle">Guidelines <i class="fas fa-chevron-down"></i></a>
+        <div class="dropdown-menu">
+          <a href="project-management.html"><i class="fas fa-tasks"></i> Project Management</a>
+          <a href="data-collection.html"><i class="fas fa-database"></i> Data Collection & Questionnaire</a>
+          <a href="tools-techniques.html"><i class="fas fa-tools"></i> Tools & Techniques</a>
+        </div>
+      </div>
+      <a href="index.html#resources" class="nav-link">Resources</a>
+      <a href="index.html#contact" class="nav-link">Contact</a>
+    </nav>
+    <button class="nav-cta" onclick="window.location.href='tools-techniques.html'">Tools & Techniques <i class="fas fa-arrow-right"></i></button>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="page-hero" style="background:linear-gradient(135deg,#0f172a 0%,#0c4a6e 50%,#075985 100%);">
+  <div class="container">
+    <div class="page-hero-breadcrumb">
+      <a href="index.html">Home</a> <i class="fas fa-chevron-right"></i>
+      <span>Data Collection & Questionnaire</span>
+    </div>
+    <span class="section-tag" style="color:#67e8f9;background:rgba(6,182,212,0.2);"><i class="fas fa-database"></i> Data Collection</span>
+    <h1>Data Collection &<br/>Questionnaire Design</h1>
+    <p>Master the science and art of questionnaire design. From screener to final question — professional principles, bias prevention, and fielding strategies that maximize data quality.</p>
+  </div>
+</section>
+
+<section class="page-content">
+  <div class="container">
+    <div class="page-layout">
+
+      <aside class="sidebar">
+        <h5>On This Page</h5>
+        <nav class="sidebar-nav">
+          <a href="#questionnaire-principles" class="active"><i class="fas fa-scroll"></i> Design Principles</a>
+          <a href="#screener"><i class="fas fa-filter"></i> Screener Design</a>
+          <a href="#question-writing"><i class="fas fa-pen"></i> Question Writing</a>
+          <a href="#bias"><i class="fas fa-balance-scale"></i> Bias Prevention</a>
+          <a href="#flow"><i class="fas fa-route"></i> Survey Flow & Logic</a>
+          <a href="#panel"><i class="fas fa-users"></i> Panel Management</a>
+          <a href="#fielding"><i class="fas fa-satellite-dish"></i> Fielding Strategies</a>
+          <a href="#data-cleaning"><i class="fas fa-broom"></i> Data Cleaning</a>
+        </nav>
+      </aside>
+
+      <main>
+
+        <!-- DESIGN PRINCIPLES -->
+        <div class="content-section" data-section="questionnaire-principles" id="questionnaire-principles">
+          <h2><i class="fas fa-scroll"></i> Questionnaire Design Principles</h2>
+          <div class="content-divider" style="background:linear-gradient(135deg,var(--secondary),#06b6d4);"></div>
+          <p class="subtitle">A well-designed questionnaire maximizes respondent engagement, minimizes bias, and produces data that can be reliably analyzed and reported.</p>
+
+          <div class="info-cards cols-3">
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(6,182,212,0.1);color:var(--secondary);"><i class="fas fa-bullseye"></i></div>
+                <h4>Clarity & Simplicity</h4>
+              </div>
+              <ul>
+                <li>Use everyday language — avoid jargon, acronyms, and technical terms</li>
+                <li>Each question should measure ONE thing only (no double-barreled questions)</li>
+                <li>Shorter sentences are always clearer than longer ones</li>
+                <li>Use active voice: "How often do you…?" not "How frequently has it been the case that you…?"</li>
+                <li>Pre-test every survey with 5–10 target respondents before launch</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(79,70,229,0.1);color:var(--primary);"><i class="fas fa-layer-group"></i></div>
+                <h4>Logical Flow & Structure</h4>
+              </div>
+              <ul>
+                <li><strong>Funnel approach:</strong> Start broad, move to specific</li>
+                <li><strong>Warm-up questions:</strong> Easy, engaging questions to start</li>
+                <li><strong>Brand/category order:</strong> Spontaneous awareness BEFORE prompted</li>
+                <li><strong>Demographic questions:</strong> Always place at the END (except age/gender for screener)</li>
+                <li><strong>Sensitive questions:</strong> Placed after rapport is established</li>
+                <li><strong>Group related topics:</strong> Don't jump between unrelated subjects</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(16,185,129,0.1);color:var(--success);"><i class="fas fa-mobile-alt"></i></div>
+                <h4>Mobile-First Design</h4>
+              </div>
+              <ul>
+                <li>60–70% of online surveys now completed on mobile devices</li>
+                <li>Avoid grid/matrix questions — impossible to navigate on small screens</li>
+                <li>Maximum 5 response options visible without scrolling</li>
+                <li>Use touch-friendly buttons and slider scales</li>
+                <li>Keep images/media small enough to load on 4G connections</li>
+                <li>Test survey rendering on iOS and Android before launch</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- The 10 Commandments -->
+          <div class="info-card" style="margin-top:24px;background:linear-gradient(135deg,rgba(6,182,212,0.04),rgba(79,70,229,0.04));border:1px solid rgba(6,182,212,0.2);">
+            <h4 style="margin-bottom:16px;color:var(--secondary);"><i class="fas fa-star" style="margin-right:8px;"></i> The 10 Commandments of Questionnaire Design</h4>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+              <div style="display:flex;align-items:flex-start;gap:10px;padding:10px;background:white;border-radius:8px;border:1px solid var(--border);">
+                <span style="background:var(--secondary);color:white;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:800;flex-shrink:0;">1</span>
+                <p style="font-size:0.84rem;color:var(--dark-3);">Never ask a question if you already know the answer or won't use the data.</p>
+              </div>
+              <div style="display:flex;align-items:flex-start;gap:10px;padding:10px;background:white;border-radius:8px;border:1px solid var(--border);">
+                <span style="background:var(--secondary);color:white;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:800;flex-shrink:0;">2</span>
+                <p style="font-size:0.84rem;color:var(--dark-3);">Every question must map to a specific research objective or analysis requirement.</p>
+              </div>
+              <div style="display:flex;align-items:flex-start;gap:10px;padding:10px;background:white;border-radius:8px;border:1px solid var(--border);">
+                <span style="background:var(--secondary);color:white;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:800;flex-shrink:0;">3</span>
+                <p style="font-size:0.84rem;color:var(--dark-3);">Never ask leading questions. "How excellent is our service?" is not a neutral question.</p>
+              </div>
+              <div style="display:flex;align-items:flex-start;gap:10px;padding:10px;background:white;border-radius:8px;border:1px solid var(--border);">
+                <span style="background:var(--secondary);color:white;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:800;flex-shrink:0;">4</span>
+                <p style="font-size:0.84rem;color:var(--dark-3);">Avoid double-barreled questions: "How satisfied are you with the speed and accuracy?" — these are two separate questions.</p>
+              </div>
+              <div style="display:flex;align-items:flex-start;gap:10px;padding:10px;background:white;border-radius:8px;border:1px solid var(--border);">
+                <span style="background:var(--secondary);color:white;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:800;flex-shrink:0;">5</span>
+                <p style="font-size:0.84rem;color:var(--dark-3);">Always offer "Don't know/Not applicable" options — forcing irrelevant answers corrupts data.</p>
+              </div>
+              <div style="display:flex;align-items:flex-start;gap:10px;padding:10px;background:white;border-radius:8px;border:1px solid var(--border);">
+                <span style="background:var(--secondary);color:white;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:800;flex-shrink:0;">6</span>
+                <p style="font-size:0.84rem;color:var(--dark-3);">Randomize response lists unless there is a logical order (e.g., age brackets, frequency scales).</p>
+              </div>
+              <div style="display:flex;align-items:flex-start;gap:10px;padding:10px;background:white;border-radius:8px;border:1px solid var(--border);">
+                <span style="background:var(--secondary);color:white;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:800;flex-shrink:0;">7</span>
+                <p style="font-size:0.84rem;color:var(--dark-3);">Use consistent scale direction throughout the survey. Mixed directions cause confusion and data error.</p>
+              </div>
+              <div style="display:flex;align-items:flex-start;gap:10px;padding:10px;background:white;border-radius:8px;border:1px solid var(--border);">
+                <span style="background:var(--secondary);color:white;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:800;flex-shrink:0;">8</span>
+                <p style="font-size:0.84rem;color:var(--dark-3);">Never exceed the agreed LOI. If you must add a question, remove one of equal length.</p>
+              </div>
+              <div style="display:flex;align-items:flex-start;gap:10px;padding:10px;background:white;border-radius:8px;border:1px solid var(--border);">
+                <span style="background:var(--secondary);color:white;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:800;flex-shrink:0;">9</span>
+                <p style="font-size:0.84rem;color:var(--dark-3);">Test, test, test. A survey not tested before launch WILL have errors. Always pilot with 10–20 respondents.</p>
+              </div>
+              <div style="display:flex;align-items:flex-start;gap:10px;padding:10px;background:white;border-radius:8px;border:1px solid var(--border);">
+                <span style="background:var(--secondary);color:white;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:800;flex-shrink:0;">10</span>
+                <p style="font-size:0.84rem;color:var(--dark-3);">Document your data map before you write a single question — know exactly what table each answer will populate.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SCREENER -->
+        <div class="content-section" data-section="screener" id="screener">
+          <h2><i class="fas fa-filter"></i> Screener Design</h2>
+          <div class="content-divider" style="background:linear-gradient(135deg,var(--secondary),#06b6d4);"></div>
+          <p class="subtitle">The screener qualifies or disqualifies respondents before they enter the main survey. Poor screener design is the #1 cause of sample quality problems.</p>
+
+          <div class="info-cards cols-2">
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(6,182,212,0.1);color:var(--secondary);"><i class="fas fa-check-double"></i></div>
+                <h4>Screener Best Practices</h4>
+              </div>
+              <ul>
+                <li><strong>Blind category:</strong> Never reveal the specific brand/topic in screener — it creates recruiting bias</li>
+                <li><strong>Security questions:</strong> Include industry exclusions (competitors, market research industry)</li>
+                <li><strong>Termination strategy:</strong> "Soft terminate" — don't tell respondents why they're disqualified</li>
+                <li><strong>Logical flow:</strong> Most critical qualifications first to minimize cost of reading disqualified respondents</li>
+                <li><strong>Quota management:</strong> Program quotas directly into survey platform — don't rely on manual monitoring</li>
+                <li><strong>Honesty check:</strong> Include a question that can be verified (e.g., job title cross-checked with LinkedIn for B2B)</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(239,68,68,0.1);color:var(--danger);"><i class="fas fa-ban"></i></div>
+                <h4>Common Screener Errors</h4>
+              </div>
+              <ul>
+                <li><strong>Over-screening:</strong> Too many qualifying criteria makes IR impossibly low</li>
+                <li><strong>Transparent screener:</strong> "Have you used [BRAND] in the last 3 months?" reveals the brand — respondents guess what to say</li>
+                <li><strong>Missing exclusions:</strong> Forgetting to exclude research industry professionals and employees of competing brands</li>
+                <li><strong>No duplicate prevention:</strong> Same respondent can re-enter if not de-duplication programmed</li>
+                <li><strong>Incoherent terminate logic:</strong> Terminates qualifying respondents or lets unqualified respondents through</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- QUESTION WRITING -->
+        <div class="content-section" data-section="question-writing" id="question-writing">
+          <h2><i class="fas fa-pen"></i> Professional Question Writing</h2>
+          <div class="content-divider" style="background:linear-gradient(135deg,var(--secondary),#06b6d4);"></div>
+          <p class="subtitle">The quality of your questions determines the quality of your data. Professional question writing is both a science and an art.</p>
+
+          <div class="data-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Question Issue</th>
+                  <th>❌ Poor Example</th>
+                  <th>✅ Improved Version</th>
+                  <th>Why It Matters</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Leading question</strong></td>
+                  <td>"Don't you agree that Brand X is the most innovative?"</td>
+                  <td>"How would you rate Brand X on innovation?"</td>
+                  <td>Leading questions inflate positive ratings and bias results</td>
+                </tr>
+                <tr>
+                  <td><strong>Double-barreled</strong></td>
+                  <td>"How satisfied are you with the speed and quality?"</td>
+                  <td>Ask separately: "Speed" + "Quality" as two questions</td>
+                  <td>Respondents may feel differently about each attribute</td>
+                </tr>
+                <tr>
+                  <td><strong>Loaded language</strong></td>
+                  <td>"How much do you enjoy our premium service?"</td>
+                  <td>"How would you describe your experience with the service?"</td>
+                  <td>"Enjoy" and "premium" assume positive experience</td>
+                </tr>
+                <tr>
+                  <td><strong>Recall bias</strong></td>
+                  <td>"How many times have you visited in the last year?"</td>
+                  <td>"How many times have you visited in the last 3 months?"</td>
+                  <td>Longer recall periods increase guessing and inaccuracy</td>
+                </tr>
+                <tr>
+                  <td><strong>Social desirability</strong></td>
+                  <td>"Do you exercise regularly?"</td>
+                  <td>"How many days per week do you typically exercise?" [0–7 scale]</td>
+                  <td>Yes/no on sensitive topics inflates "correct" behaviour</td>
+                </tr>
+                <tr>
+                  <td><strong>Undefined terms</strong></td>
+                  <td>"How often do you shop frequently?"</td>
+                  <td>"How often do you shop online for clothing? [Daily / Weekly / Monthly / Less often / Never]"</td>
+                  <td>"Frequently" means different things to different people</td>
+                </tr>
+                <tr>
+                  <td><strong>Hypothetical vagueness</strong></td>
+                  <td>"Would you buy this product if it existed?"</td>
+                  <td>"If [PRODUCT] were available at [PRICE], how likely would you be to purchase in the next 3 months?"</td>
+                  <td>Hypotheticals need context and specific timeframes</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- BIAS -->
+        <div class="content-section" data-section="bias" id="bias">
+          <h2><i class="fas fa-balance-scale"></i> Bias Prevention in Surveys</h2>
+          <div class="content-divider" style="background:linear-gradient(135deg,var(--secondary),#06b6d4);"></div>
+          <p class="subtitle">Bias in surveys is insidious — it can be invisible in the data yet profoundly distort findings. Every researcher must be fluent in bias identification and prevention.</p>
+
+          <div class="info-cards cols-3">
+            <div class="info-card" style="border-top:3px solid var(--danger);">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(239,68,68,0.1);color:var(--danger);"><i class="fas fa-long-arrow-alt-right"></i></div>
+                <h4>Order Bias</h4>
+              </div>
+              <p>The position of a question or response option influences the answer. Early items get more attention; first options are selected more often.</p>
+              <p><strong>Prevention:</strong> Randomize question order within sections; rotate response lists; use split-sample designs to test order effects.</p>
+            </div>
+            <div class="info-card" style="border-top:3px solid var(--warning);">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(245,158,11,0.1);color:var(--warning);"><i class="fas fa-thumbs-up"></i></div>
+                <h4>Acquiescence Bias</h4>
+              </div>
+              <p>Respondents tend to agree with statements regardless of content — especially on agree/disagree scales. ("Yes-saying" tendency).</p>
+              <p><strong>Prevention:</strong> Include both positively and negatively worded items; use forced-choice or comparative formats.</p>
+            </div>
+            <div class="info-card" style="border-top:3px solid var(--primary);">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(79,70,229,0.1);color:var(--primary);"><i class="fas fa-smile"></i></div>
+                <h4>Social Desirability Bias</h4>
+              </div>
+              <p>Respondents answer in ways they believe are socially acceptable rather than truthfully — especially for sensitive behaviors.</p>
+              <p><strong>Prevention:</strong> Normalize behavior in question wording; use indirect questioning ("some people..."); guarantee anonymity.</p>
+            </div>
+            <div class="info-card" style="border-top:3px solid var(--accent);">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(139,92,246,0.1);color:var(--accent);"><i class="fas fa-anchor"></i></div>
+                <h4>Anchoring Bias</h4>
+              </div>
+              <p>The first number or frame presented becomes the reference point for subsequent judgments. Common in pricing and estimation questions.</p>
+              <p><strong>Prevention:</strong> Use open-ended numeric questions before providing ranges; test different anchors with split samples.</p>
+            </div>
+            <div class="info-card" style="border-top:3px solid var(--secondary);">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(6,182,212,0.1);color:var(--secondary);"><i class="fas fa-eye"></i></div>
+                <h4>Framing Bias</h4>
+              </div>
+              <p>How a question is worded — positively or negatively — significantly changes responses even when the underlying question is identical.</p>
+              <p><strong>Prevention:</strong> Test alternative framings with split samples; use neutral language; pilot-test with target respondents.</p>
+            </div>
+            <div class="info-card" style="border-top:3px solid var(--success);">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(16,185,129,0.1);color:var(--success);"><i class="fas fa-star"></i></div>
+                <h4>Halo / Horn Bias</h4>
+              </div>
+              <p>An overall positive impression (halo) or negative impression (horn) of a brand causes respondents to rate all attributes consistently high or low.</p>
+              <p><strong>Prevention:</strong> Rotate the order of brands rated; include competitor brands to provide contrast; use implicit association tests.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- SURVEY FLOW -->
+        <div class="content-section" data-section="flow" id="flow">
+          <h2><i class="fas fa-route"></i> Survey Flow & Logic Programming</h2>
+          <div class="content-divider" style="background:linear-gradient(135deg,var(--secondary),#06b6d4);"></div>
+          <p class="subtitle">Proper survey logic ensures respondents only see relevant questions, creating a seamless experience while protecting data integrity.</p>
+
+          <div class="accordion">
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <span><i class="fas fa-code-branch" style="color:var(--secondary);margin-right:8px;"></i> Skip Logic & Branching</span>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="accordion-body">
+                <div class="accordion-body-inner">
+                  <p>Skip logic routes respondents to different questions based on their previous answers. Essential for any survey with more than a few questions.</p>
+                  <ul>
+                    <li>Document all logic in a flow chart before programming begins</li>
+                    <li>Test every possible path through the survey — not just the "expected" path</li>
+                    <li>Brand-specific questions should only appear for respondents who have used/heard of that brand</li>
+                    <li>Never let a "skip" reveal what the "correct" answer should have been</li>
+                    <li>Always include a "catch-all" path for unanticipated responses</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <span><i class="fas fa-list-ol" style="color:var(--secondary);margin-right:8px;"></i> Piping & Carry-Forward</span>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="accordion-body">
+                <div class="accordion-body-inner">
+                  <p>Piping inserts respondents' previous answers into later questions to create a personalized, relevant survey experience.</p>
+                  <ul>
+                    <li><strong>Text piping:</strong> "You mentioned using [PIPED BRAND] — how would you rate your experience?"</li>
+                    <li><strong>List carry-forward:</strong> Only show brands selected in a prior awareness question in a follow-up rating question</li>
+                    <li><strong>Prevents:</strong> Respondents rating brands they don't know (inflates positive ratings from guessing)</li>
+                    <li><strong>Programming tip:</strong> Always have a "minimum carry-forward" fallback — what if zero brands are selected?</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <span><i class="fas fa-user-shield" style="color:var(--secondary);margin-right:8px;"></i> Attention & Quality Checks</span>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="accordion-body">
+                <div class="accordion-body-inner">
+                  <p>Embedded attention check questions help identify inattentive or fraudulent respondents who should be removed before analysis.</p>
+                  <ul>
+                    <li><strong>Instructional manipulation check:</strong> "Please select 'Strongly Agree' for this question" — embedded in a grid</li>
+                    <li><strong>Consistency check:</strong> Ask same concept twice in different phrasing and compare responses</li>
+                    <li><strong>Open-end check:</strong> "What is the capital city of France?" — screens for gibberish respondents</li>
+                    <li><strong>Speeder trap:</strong> Monitor time-per-page and flag those below 50% median completion time</li>
+                    <li><strong>Trap question:</strong> "This is a quality check — please select 'Other' for this question"</li>
+                    <li><strong>Threshold:</strong> Remove respondents who fail 2+ quality checks</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PANEL MANAGEMENT -->
+        <div class="content-section" data-section="panel" id="panel">
+          <h2><i class="fas fa-users"></i> Online Panel Management</h2>
+          <div class="content-divider" style="background:linear-gradient(135deg,var(--secondary),#06b6d4);"></div>
+          <p class="subtitle">Understanding how online panels work — and their limitations — is essential for any researcher conducting online quantitative research.</p>
+
+          <div class="info-cards cols-2">
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(6,182,212,0.1);color:var(--secondary);"><i class="fas fa-cogs"></i></div>
+                <h4>How Online Panels Work</h4>
+              </div>
+              <ul>
+                <li><strong>Recruitment:</strong> Panelists are recruited via website ads, email, social media, and partner sites</li>
+                <li><strong>Profiling:</strong> Members complete profile surveys to capture demographics, behaviors, and product usage</li>
+                <li><strong>Invitation:</strong> Matching algorithms send survey invitations based on study requirements</li>
+                <li><strong>Incentives:</strong> Points, cash, or gift cards upon survey completion</li>
+                <li><strong>Quality controls:</strong> Minimum time since last survey, fraud detection, IP monitoring</li>
+                <li><strong>Freshness:</strong> Regular re-profiling to update panelist data and remove inactive members</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(239,68,68,0.1);color:var(--danger);"><i class="fas fa-exclamation-circle"></i></div>
+                <h4>Panel Quality Red Flags</h4>
+              </div>
+              <ul>
+                <li><strong>Claimed vs. actual IR:</strong> Supplier claims 30% IR but actual field shows 12%</li>
+                <li><strong>Rapid completion:</strong> Survey completed in impossible speed (e.g., 15-min survey in 3 minutes)</li>
+                <li><strong>Professional respondents:</strong> Panelists completing dozens of surveys per day</li>
+                <li><strong>Inconsistent profiles:</strong> Claimed demographics don't match surveyed behavior patterns</li>
+                <li><strong>Geographic impossibilities:</strong> Respondent claims to be in New York but IP shows Eastern Europe</li>
+                <li><strong>Bot activity:</strong> Identical open-end text across multiple responses</li>
+                <li><strong>ESOMAR 28:</strong> Insist on answers to all 28 questions before using a new panel supplier</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- FIELDING STRATEGIES -->
+        <div class="content-section" data-section="fielding" id="fielding">
+          <h2><i class="fas fa-satellite-dish"></i> Fielding Strategies</h2>
+          <div class="content-divider" style="background:linear-gradient(135deg,var(--secondary),#06b6d4);"></div>
+          <p class="subtitle">Effective fielding strategy maximizes response rates, controls costs, and delivers data within timeline while maintaining quality standards.</p>
+
+          <div class="info-cards cols-3">
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(6,182,212,0.1);color:var(--secondary);"><i class="fas fa-rocket"></i></div>
+                <h4>Soft Launch Protocol</h4>
+              </div>
+              <p>Always launch with 10% of target sample first to catch issues before full field investment.</p>
+              <ul>
+                <li>Monitor IR, LOI, drop-off points, and quality flags</li>
+                <li>Check data file against expected structure</li>
+                <li>Validate quota tracking is accurate</li>
+                <li>Review first open-end responses for quality</li>
+                <li>Only open full field after PM sign-off on soft launch data</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(245,158,11,0.1);color:var(--warning);"><i class="fas fa-chart-area"></i></div>
+                <h4>Response Rate Optimization</h4>
+              </div>
+              <ul>
+                <li><strong>Subject line:</strong> Personalize survey invitations (higher open rate)</li>
+                <li><strong>Mobile-optimize:</strong> 60%+ of opens are on mobile — responsive design essential</li>
+                <li><strong>Progress bar:</strong> Show completion progress — reduces drop-off by 15–20%</li>
+                <li><strong>LOI reduction:</strong> Every minute removed improves completion rate</li>
+                <li><strong>Reminder emails:</strong> 2 reminders maximum; 24 and 72 hours after initial invite</li>
+                <li><strong>Timing:</strong> Tuesday–Thursday, 10am–2pm local time typically best</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(16,185,129,0.1);color:var(--success);"><i class="fas fa-eye"></i></div>
+                <h4>Field Monitoring</h4>
+              </div>
+              <ul>
+                <li>Daily quota reports vs. target</li>
+                <li>Monitor LOI trend (should stay stable; spikes indicate confusion)</li>
+                <li>Drop-off analysis by question — high drop-off indicates problem questions</li>
+                <li>IR monitoring: If below projection, escalate immediately</li>
+                <li>Provide client with daily field update email</li>
+                <li>Mid-field check-in: Review first 50% of data for anomalies</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- DATA CLEANING -->
+        <div class="content-section" data-section="data-cleaning" id="data-cleaning">
+          <h2><i class="fas fa-broom"></i> Data Cleaning & Preparation</h2>
+          <div class="content-divider" style="background:linear-gradient(135deg,var(--secondary),#06b6d4);"></div>
+          <p class="subtitle">Clean data is the foundation of reliable analysis. Data cleaning should be systematic, documented, and completed before any analysis begins.</p>
+
+          <div class="info-cards cols-2">
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(6,182,212,0.1);color:var(--secondary);"><i class="fas fa-clipboard-check"></i></div>
+                <h4>Data Cleaning Checklist</h4>
+              </div>
+              <ul>
+                <li><strong>Remove speeders:</strong> Flag and remove responses &lt;33% of median LOI</li>
+                <li><strong>Straight-liners:</strong> Remove those giving identical ratings across all grid items</li>
+                <li><strong>Failed attention checks:</strong> Remove respondents who failed 2+ quality questions</li>
+                <li><strong>Duplicate removal:</strong> De-duplicate by survey ID, IP + fingerprint, or email hash</li>
+                <li><strong>Out-of-quota:</strong> Remove over-quota completes not needed for final sample</li>
+                <li><strong>Open-end review:</strong> Flag gibberish, profanity, personal data for removal/redaction</li>
+                <li><strong>Logical inconsistencies:</strong> Age/life stage incompatibility, spend beyond stated income</li>
+                <li><strong>Outlier treatment:</strong> Numeric questions — review and winsorize or exclude extreme values</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(79,70,229,0.1);color:var(--primary);"><i class="fas fa-weight-hanging"></i></div>
+                <h4>Data Weighting</h4>
+              </div>
+              <p>Weighting adjusts the sample to better represent the target population based on known demographic benchmarks.</p>
+              <ul>
+                <li><strong>Rim/Raking weighting:</strong> Most common method — iteratively weight on multiple variables simultaneously</li>
+                <li><strong>Cell weighting:</strong> Apply weight to each demographic cell (more stable but requires larger samples)</li>
+                <li><strong>Weight ratio limit:</strong> No single respondent should receive weight &gt;3x or &lt;0.3x to avoid inflating variance</li>
+                <li><strong>Benchmarks:</strong> Use census data, industry data, or previous tracked waves</li>
+                <li><strong>Documentation:</strong> Always document pre- and post-weight sample profiles for methodology appendix</li>
+                <li><strong>Report both:</strong> Always report unweighted and weighted n in methodology section</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tip-box" style="border-left-color:var(--secondary);">
+            <i class="fas fa-database" style="color:var(--secondary);"></i>
+            <p><strong>Data Quality Documentation:</strong> Maintain a "cleaning log" for every project documenting: how many records were removed, why, and the pre/post-cleaning sample size. This is required for ISO 20252 compliance and should always be available for client review on request.</p>
+          </div>
+        </div>
+
+      </main>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-icon"><i class="fas fa-chart-pie"></i></span>
+          <div class="logo-text">
+            <span class="logo-main">ResearchPro</span>
+            <span class="logo-sub">HUB</span>
+          </div>
+        </a>
+        <p>The exclusive knowledge platform for market research professionals worldwide.</p>
+        <div class="footer-badges">
+          <span class="badge-item">ESOMAR Member</span>
+          <span class="badge-item">MRS Certified</span>
+          <span class="badge-item">ISO 20252</span>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Research Methods</h5>
+        <ul>
+          <li><a href="quantitative.html">Quantitative Research</a></li>
+          <li><a href="qualitative.html">Qualitative Research</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Guidelines</h5>
+        <ul>
+          <li><a href="project-management.html">Project Management</a></li>
+          <li><a href="data-collection.html">Data Collection</a></li>
+          <li><a href="tools-techniques.html">Tools & Techniques</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Standards</h5>
+        <ul>
+          <li><a href="#">ESOMAR</a></li>
+          <li><a href="#">MRS (UK)</a></li>
+          <li><a href="#">ISO 20252</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 ResearchPro Hub. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

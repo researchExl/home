@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Project Management | ResearchPro Hub</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <span><i class="fas fa-envelope"></i> info@researchprohub.com</span>
+    <span><i class="fas fa-phone"></i> +1 (800) 555-RESEARCH</span>
+    <span class="topbar-badge"><i class="fas fa-shield-alt"></i> Trusted by 3,500+ Research Firms Worldwide</span>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<header class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="logo">
+      <span class="logo-icon"><i class="fas fa-chart-pie"></i></span>
+      <div class="logo-text">
+        <span class="logo-main">ResearchPro</span>
+        <span class="logo-sub">HUB</span>
+      </div>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-link">Home</a>
+      <div class="nav-dropdown">
+        <a href="#" class="nav-link dropdown-toggle">Research Methods <i class="fas fa-chevron-down"></i></a>
+        <div class="dropdown-menu">
+          <a href="quantitative.html"><i class="fas fa-chart-bar"></i> Quantitative Research</a>
+          <a href="qualitative.html"><i class="fas fa-comments"></i> Qualitative Research</a>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <a href="#" class="nav-link active dropdown-toggle">Guidelines <i class="fas fa-chevron-down"></i></a>
+        <div class="dropdown-menu">
+          <a href="project-management.html"><i class="fas fa-tasks"></i> Project Management</a>
+          <a href="data-collection.html"><i class="fas fa-database"></i> Data Collection & Questionnaire</a>
+          <a href="tools-techniques.html"><i class="fas fa-tools"></i> Tools & Techniques</a>
+        </div>
+      </div>
+      <a href="index.html#resources" class="nav-link">Resources</a>
+      <a href="index.html#contact" class="nav-link">Contact</a>
+    </nav>
+    <button class="nav-cta" onclick="window.location.href='data-collection.html'">Next: Data Collection <i class="fas fa-arrow-right"></i></button>
+    <button class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- PAGE HERO -->
+<section class="page-hero" style="background:linear-gradient(135deg,#0f172a 0%,#064e3b 50%,#065f46 100%);">
+  <div class="container">
+    <div class="page-hero-breadcrumb">
+      <a href="index.html">Home</a> <i class="fas fa-chevron-right"></i>
+      <span>Project Management</span>
+    </div>
+    <span class="section-tag" style="color:#6ee7b7;background:rgba(16,185,129,0.2);"><i class="fas fa-tasks"></i> Project Management</span>
+    <h1>Market Research<br/>Project Management Guide</h1>
+    <p>From research brief to final report — a comprehensive guide to managing market research projects with precision, on time, and within budget.</p>
+  </div>
+</section>
+
+<section class="page-content">
+  <div class="container">
+    <div class="page-layout">
+
+      <aside class="sidebar">
+        <h5>On This Page</h5>
+        <nav class="sidebar-nav">
+          <a href="#brief" class="active"><i class="fas fa-file-alt"></i> Research Brief</a>
+          <a href="#phases"><i class="fas fa-stream"></i> Project Phases</a>
+          <a href="#timeline"><i class="fas fa-calendar-alt"></i> Timeline Planning</a>
+          <a href="#stakeholders"><i class="fas fa-users-cog"></i> Stakeholder Management</a>
+          <a href="#vendors"><i class="fas fa-handshake"></i> Vendor Management</a>
+          <a href="#quality"><i class="fas fa-shield-check"></i> Quality Assurance</a>
+          <a href="#budget"><i class="fas fa-coins"></i> Budget Management</a>
+          <a href="#risk"><i class="fas fa-exclamation-triangle"></i> Risk Management</a>
+        </nav>
+      </aside>
+
+      <main>
+
+        <!-- RESEARCH BRIEF -->
+        <div class="content-section" data-section="brief" id="brief">
+          <h2><i class="fas fa-file-alt"></i> The Research Brief</h2>
+          <div class="content-divider" style="background:linear-gradient(135deg,var(--success),#34d399);"></div>
+          <p class="subtitle">The research brief is the foundation of every successful project. A well-written brief ensures alignment between client expectations and researcher deliverables before any work begins.</p>
+
+          <div class="tip-box" style="border-left-color:var(--success);">
+            <i class="fas fa-lightbulb" style="color:var(--success);"></i>
+            <p><strong>Brief Best Practice:</strong> Never begin a project without a signed-off research brief. Scope creep, methodology changes, and missed objectives are almost always traceable to a vague or missing brief. Invest time upfront — it saves significantly more time later.</p>
+          </div>
+
+          <div class="info-cards cols-2" style="margin-top:20px;">
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(16,185,129,0.1);color:var(--success);"><i class="fas fa-clipboard-list"></i></div>
+                <h4>Key Elements of a Research Brief</h4>
+              </div>
+              <ul>
+                <li><strong>Business context:</strong> Company situation, competitive environment, key business challenges</li>
+                <li><strong>Research objectives:</strong> Specific, measurable questions the research must answer</li>
+                <li><strong>Target audience:</strong> Who are the respondents/participants?</li>
+                <li><strong>Methodology preference:</strong> Any pre-defined method requirements</li>
+                <li><strong>Geographic scope:</strong> Markets, regions, countries included</li>
+                <li><strong>Key deliverables:</strong> Report format, presentation, raw data, toplines</li>
+                <li><strong>Timeline:</strong> Key milestone dates and hard deadlines</li>
+                <li><strong>Budget:</strong> Overall budget or indicative range</li>
+                <li><strong>Decision criteria:</strong> How will findings be used? What decisions will they inform?</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(239,68,68,0.1);color:var(--danger);"><i class="fas fa-times-circle"></i></div>
+                <h4>Common Brief Failures</h4>
+              </div>
+              <ul>
+                <li><strong>Vague objectives:</strong> "Understand the market" is not a research objective — it's a business aspiration</li>
+                <li><strong>Too many objectives:</strong> A single study cannot answer every question — prioritize ruthlessly</li>
+                <li><strong>Missing context:</strong> Not sharing what is already known wastes resources</li>
+                <li><strong>Predetermined conclusions:</strong> Brief that hints at expected findings biases the research</li>
+                <li><strong>Undefined target audience:</strong> "General consumers" is never specific enough</li>
+                <li><strong>No timeline clarity:</strong> Hard deadlines (board presentation dates) must be stated upfront</li>
+                <li><strong>HIPPO problem:</strong> Brief written by/for the Highest Paid Person's Opinion — not business needs</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROJECT PHASES -->
+        <div class="content-section" data-section="phases" id="phases">
+          <h2><i class="fas fa-stream"></i> Research Project Phases</h2>
+          <div class="content-divider" style="background:linear-gradient(135deg,var(--success),#34d399);"></div>
+          <p class="subtitle">Every market research project follows a predictable lifecycle. Understanding each phase's deliverables and dependencies is essential to professional project management.</p>
+
+          <div class="data-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Phase</th>
+                  <th>Key Activities</th>
+                  <th>Deliverables</th>
+                  <th>Typical Duration</th>
+                  <th>Who's Responsible</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>1. Initiation</strong></td>
+                  <td>Brief review, proposal development, kick-off meeting</td>
+                  <td>Signed proposal, research design document, project plan</td>
+                  <td>3–7 days</td>
+                  <td>Account Director + Research Director</td>
+                </tr>
+                <tr>
+                  <td><strong>2. Design</strong></td>
+                  <td>Questionnaire/DG drafting, screener design, sample design, programming spec</td>
+                  <td>Draft questionnaire/DG, screener, sample plan</td>
+                  <td>5–14 days</td>
+                  <td>Senior Researcher + PM</td>
+                </tr>
+                <tr>
+                  <td><strong>3. Review & Approval</strong></td>
+                  <td>Client review of instruments, internal QC, pilot/cognitive testing</td>
+                  <td>Client-approved instruments, pilot debrief</td>
+                  <td>5–10 days</td>
+                  <td>Client + Research Team</td>
+                </tr>
+                <tr>
+                  <td><strong>4. Programming & Setup</strong></td>
+                  <td>Survey programming, logic checks, vendor briefing, recruiter briefing</td>
+                  <td>Tested/programmed survey, vendor POs, recruitment materials</td>
+                  <td>3–7 days</td>
+                  <td>Project Manager + Tech/Vendor</td>
+                </tr>
+                <tr>
+                  <td><strong>5. Fieldwork</strong></td>
+                  <td>Data collection, daily monitoring, mid-field check, quality checks</td>
+                  <td>Daily field updates, mid-field report, clean data</td>
+                  <td>7–21 days</td>
+                  <td>PM + Field Team</td>
+                </tr>
+                <tr>
+                  <td><strong>6. Analysis</strong></td>
+                  <td>Data cleaning, weighting, tabulation, statistical analysis, insight development</td>
+                  <td>SPSS/data file, banners/tabs, analysis charts</td>
+                  <td>7–14 days</td>
+                  <td>Senior Analyst + Data Team</td>
+                </tr>
+                <tr>
+                  <td><strong>7. Reporting</strong></td>
+                  <td>Report writing, internal review, client presentation, Q&A</td>
+                  <td>Draft report, final report, presentation deck</td>
+                  <td>5–10 days</td>
+                  <td>Research Director + Account Team</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- TIMELINE PLANNING -->
+        <div class="content-section" data-section="timeline" id="timeline">
+          <h2><i class="fas fa-calendar-alt"></i> Timeline Planning</h2>
+          <div class="content-divider" style="background:linear-gradient(135deg,var(--success),#34d399);"></div>
+          <p class="subtitle">Realistic timeline planning is one of the most critical skills in research project management. Under-promising and over-delivering builds long-term client trust.</p>
+
+          <div class="info-cards cols-2">
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(16,185,129,0.1);color:var(--success);"><i class="fas fa-clock"></i></div>
+                <h4>Typical Timelines by Method</h4>
+              </div>
+              <ul>
+                <li><strong>Online quant survey (consumer, panel):</strong> 5–8 weeks total</li>
+                <li><strong>Online quant survey (B2B):</strong> 8–12 weeks total</li>
+                <li><strong>Focus groups (2–4 groups):</strong> 6–8 weeks total</li>
+                <li><strong>IDI program (10–15 IDIs):</strong> 6–10 weeks total</li>
+                <li><strong>Omnibus:</strong> 2–3 weeks total</li>
+                <li><strong>Ethnography (8–12 visits):</strong> 10–14 weeks total</li>
+                <li><strong>Online bulletin board (7 days):</strong> 5–7 weeks total</li>
+                <li><strong>Brand tracker wave:</strong> 4–6 weeks per wave</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(245,158,11,0.1);color:var(--warning);"><i class="fas fa-exclamation-triangle"></i></div>
+                <h4>Common Timeline Risks</h4>
+              </div>
+              <ul>
+                <li><strong>Slow client approvals:</strong> Build in 3–5 day buffer per review milestone</li>
+                <li><strong>Low incidence rate:</strong> Pre-screen before full launch; extend field if needed</li>
+                <li><strong>Hard-to-recruit audience:</strong> B2B professionals need 2–3x more lead time</li>
+                <li><strong>Survey length creep:</strong> Every added question extends LOI and reduces response rate</li>
+                <li><strong>Analysis underestimation:</strong> Complex studies (conjoint, seg) need 10–14 days minimum</li>
+                <li><strong>Report revision cycles:</strong> Budget 2 rounds of internal review before client delivery</li>
+                <li><strong>Public holidays:</strong> Fieldwork in Q4 particularly affected (US, UK, holiday calendars)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- STAKEHOLDER MANAGEMENT -->
+        <div class="content-section" data-section="stakeholders" id="stakeholders">
+          <h2><i class="fas fa-users-cog"></i> Stakeholder Management</h2>
+          <div class="content-divider" style="background:linear-gradient(135deg,var(--success),#34d399);"></div>
+          <p class="subtitle">Research projects involve multiple internal and external stakeholders with different needs, levels of engagement, and communication preferences.</p>
+
+          <div class="info-cards cols-3">
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(79,70,229,0.1);color:var(--primary);"><i class="fas fa-user-tie"></i></div>
+                <h4>Client-Side Stakeholders</h4>
+              </div>
+              <ul>
+                <li><strong>Research Manager/Director:</strong> Day-to-day project contact; technical decisions</li>
+                <li><strong>Marketing/Insights Lead:</strong> Brief owner; business context holder</li>
+                <li><strong>C-Suite / Senior Leadership:</strong> Report consumers; need executive summaries</li>
+                <li><strong>Legal/Compliance:</strong> Data privacy, regulatory approval</li>
+                <li><strong>Finance/Procurement:</strong> PO approvals, budget sign-off</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(139,92,246,0.1);color:var(--accent);"><i class="fas fa-building"></i></div>
+                <h4>Agency-Side Team</h4>
+              </div>
+              <ul>
+                <li><strong>Account Director:</strong> Client relationship owner; commercial lead</li>
+                <li><strong>Research Director:</strong> Methodology and quality owner</li>
+                <li><strong>Project Manager:</strong> Timeline, logistics, vendor coordination</li>
+                <li><strong>Analyst/Researcher:</strong> Instrument design, analysis, report writing</li>
+                <li><strong>Field/Operations:</strong> Recruitment, survey programming, data delivery</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(6,182,212,0.1);color:var(--secondary);"><i class="fas fa-handshake"></i></div>
+                <h4>Communication Cadence</h4>
+              </div>
+              <ul>
+                <li><strong>Kick-off meeting:</strong> Project team + client; scope, timeline, roles</li>
+                <li><strong>Weekly status updates:</strong> Email summary of progress, upcoming milestones, blockers</li>
+                <li><strong>Mid-field update:</strong> Sample progress, early quality observations</li>
+                <li><strong>Topline debrief:</strong> Preliminary findings 1–2 days before full report</li>
+                <li><strong>Report presentation:</strong> In-person or video; Q&A session included</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- VENDOR MANAGEMENT -->
+        <div class="content-section" data-section="vendors" id="vendors">
+          <h2><i class="fas fa-handshake"></i> Vendor Management</h2>
+          <div class="content-divider" style="background:linear-gradient(135deg,var(--success),#34d399);"></div>
+          <p class="subtitle">Most research projects rely on a supply chain of specialist vendors: panels, recruiters, moderators, translators, and technology platforms.</p>
+
+          <div class="accordion">
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <span><i class="fas fa-users" style="color:var(--success);margin-right:8px;"></i> Panel & Sample Suppliers</span>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="accordion-body">
+                <div class="accordion-body-inner">
+                  <p>Online panels provide the largest source of survey respondents. Quality varies enormously — vendor selection and quality protocols are critical.</p>
+                  <ul>
+                    <li>Always request panel methodology documentation before engagement</li>
+                    <li>Check panel size in specific target audience demographics before committing</li>
+                    <li>Require ESOMAR 28 questions answered for any new panel supplier</li>
+                    <li>Monitor response quality in real-time: speedsters, straight-liners, open-end gibberish</li>
+                    <li>Major suppliers: Dynata, Lucid, Qualtrics Panels, Toluna, Cint, Kantar Profiles</li>
+                    <li>For B2B: Specialist panels required — general consumer panels not suitable</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <span><i class="fas fa-building-user" style="color:var(--success);margin-right:8px;"></i> Qualitative Recruiters & Facilities</span>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="accordion-body">
+                <div class="accordion-body-inner">
+                  <p>Qualitative recruitment quality directly determines the quality of insights. Specialist recruiters are essential — never use general databases for precision recruitment.</p>
+                  <ul>
+                    <li>Brief recruiters in person or via detailed written spec — verbal briefings alone are not sufficient</li>
+                    <li>Provide written screener with demographic quotas and qualification criteria</li>
+                    <li>Request confirmation calls 48 hours before each session</li>
+                    <li>Over-recruit by 20–25% and always arrange "floater" participants</li>
+                    <li>Facility requirements: recording equipment, backroom for clients, comfort for participants</li>
+                    <li>Incentive rates: Match to audience and session length — underpaying causes cancellations</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <span><i class="fas fa-globe" style="color:var(--success);margin-right:8px;"></i> Translation & Localization Vendors</span>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="accordion-body">
+                <div class="accordion-body-inner">
+                  <p>Multi-market research requires professional translation that preserves meaning, tone, and survey flow — not just literal word translation.</p>
+                  <ul>
+                    <li>Use back-translation process: translate → translate back → compare for meaning drift</li>
+                    <li>Native speakers in target country must review all instruments</li>
+                    <li>Rating scales may need adaptation (some cultures avoid extremes — ceiling/floor effects)</li>
+                    <li>Double-byte character sets (Japanese, Chinese, Arabic) require technical programming support</li>
+                    <li>Report translation: Use bilingual research professionals, not general translators, for insights documents</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- QUALITY ASSURANCE -->
+        <div class="content-section" data-section="quality" id="quality">
+          <h2><i class="fas fa-shield-check"></i> Quality Assurance in Market Research</h2>
+          <div class="content-divider" style="background:linear-gradient(135deg,var(--success),#34d399);"></div>
+          <p class="subtitle">Data quality is non-negotiable. A single piece of bad data delivered to a client is more damaging than a delayed report. QA must be built into every phase of the project.</p>
+
+          <div class="info-cards cols-2">
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(16,185,129,0.1);color:var(--success);"><i class="fas fa-filter"></i></div>
+                <h4>Quantitative QA Checklist</h4>
+              </div>
+              <ul>
+                <li><strong>Pre-field:</strong> Survey logic testing, pilot of 10–20 interviews, client sign-off on data map</li>
+                <li><strong>Speeders:</strong> Flag respondents completing in &lt;30% of median LOI</li>
+                <li><strong>Straight-liners:</strong> Same response across all grid/matrix questions</li>
+                <li><strong>Open-end quality:</strong> Gibberish, single-character, or irrelevant responses</li>
+                <li><strong>Consistency checks:</strong> Screen-question vs. survey answers (age claimed vs. stated)</li>
+                <li><strong>Duplicate IDs:</strong> De-duplicate by device fingerprint + email + IP</li>
+                <li><strong>Red herrings:</strong> Attention check questions embedded in grid batteries</li>
+                <li><strong>Post-field cleaning:</strong> Remove &lt;5% total responses as industry standard</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(79,70,229,0.1);color:var(--primary);"><i class="fas fa-microphone-slash"></i></div>
+                <h4>Qualitative QA Checklist</h4>
+              </div>
+              <ul>
+                <li><strong>Screener validation:</strong> Back-check qualifications in-session before proceeding</li>
+                <li><strong>Moderator guide testing:</strong> Pilot guide with internal team before first real session</li>
+                <li><strong>Recording quality:</strong> Test audio/video setup before each session begins</li>
+                <li><strong>Transcript QC:</strong> Check accuracy of auto-transcripts against recording</li>
+                <li><strong>Coding reliability:</strong> Second analyst codes 10–20% of data (intercoder reliability)</li>
+                <li><strong>Observer feedback:</strong> Debrief with client observers immediately after each session</li>
+                <li><strong>No shows management:</strong> Floater participants ready; never run with fewer than 4 in a group</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- BUDGET -->
+        <div class="content-section" data-section="budget" id="budget">
+          <h2><i class="fas fa-coins"></i> Research Budget Management</h2>
+          <div class="content-divider" style="background:linear-gradient(135deg,var(--success),#34d399);"></div>
+          <p class="subtitle">Accurate budgeting is a core competency for research project managers. Understanding cost drivers enables smarter project design decisions.</p>
+
+          <div class="data-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Cost Category</th>
+                  <th>Typical % of Budget</th>
+                  <th>Key Cost Drivers</th>
+                  <th>Budget Tip</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Sample / Panel</strong></td>
+                  <td>25–40%</td>
+                  <td>Sample size, incidence rate, LOI, audience specificity</td>
+                  <td>Low IR (&lt;20%) multiplies sample cost significantly — screen early</td>
+                </tr>
+                <tr>
+                  <td><strong>Survey Programming</strong></td>
+                  <td>8–15%</td>
+                  <td>Survey complexity, number of routing rules, media/conjoint</td>
+                  <td>Reduce complex logic and media stimuli to control programming costs</td>
+                </tr>
+                <tr>
+                  <td><strong>Qualitative Recruitment</strong></td>
+                  <td>15–25%</td>
+                  <td>Audience specification, geographic spread, incentive level</td>
+                  <td>B2B audiences cost 3–5x more than consumer to recruit</td>
+                </tr>
+                <tr>
+                  <td><strong>Venue / Facilities</strong></td>
+                  <td>5–10%</td>
+                  <td>Market, location, duration, backroom requirements</td>
+                  <td>Online groups eliminate venue costs — significant saving for multi-market</td>
+                </tr>
+                <tr>
+                  <td><strong>Analysis & Reporting</strong></td>
+                  <td>25–35%</td>
+                  <td>Depth of analysis, number of subgroups, deliverable format</td>
+                  <td>Agree deliverable format in advance — avoid scope creep in reporting</td>
+                </tr>
+                <tr>
+                  <td><strong>Translation</strong></td>
+                  <td>5–15%</td>
+                  <td>Number of languages, document length, turnaround</td>
+                  <td>Brief translators with original instruments — never reconstruct from memory</td>
+                </tr>
+                <tr>
+                  <td><strong>Contingency</strong></td>
+                  <td>10–15%</td>
+                  <td>Project risk level, client change rate, field unpredictability</td>
+                  <td>Always build in contingency — never present it as a line item to clients</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- RISK MANAGEMENT -->
+        <div class="content-section" data-section="risk" id="risk">
+          <h2><i class="fas fa-exclamation-triangle"></i> Risk Management</h2>
+          <div class="content-divider" style="background:linear-gradient(135deg,var(--success),#34d399);"></div>
+          <p class="subtitle">Proactive risk identification and mitigation is what separates average project managers from exceptional ones. Anticipate problems before they become crises.</p>
+
+          <div class="info-cards cols-2">
+            <div class="info-card" style="border-top:3px solid var(--danger);">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(239,68,68,0.1);color:var(--danger);"><i class="fas fa-fire"></i></div>
+                <h4>High-Risk Situations</h4>
+              </div>
+              <ul>
+                <li>Very low incidence rate (&lt;10%)</li>
+                <li>Hard-to-reach / niche B2B audience</li>
+                <li>Multiple markets simultaneously</li>
+                <li>Very short timeline (&lt;4 weeks end-to-end)</li>
+                <li>Complex methodology (conjoint, tracking launch)</li>
+                <li>Sensitive topic (health, politics, finance)</li>
+                <li>First-time client unfamiliar with research process</li>
+              </ul>
+            </div>
+            <div class="info-card" style="border-top:3px solid var(--success);">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(16,185,129,0.1);color:var(--success);"><i class="fas fa-shield-alt"></i></div>
+                <h4>Risk Mitigation Strategies</h4>
+              </div>
+              <ul>
+                <li><strong>Pre-qualify IR:</strong> Run soft launch (n=50) before committing full field</li>
+                <li><strong>Buffer timeline:</strong> Add 25–30% time contingency to all milestones</li>
+                <li><strong>Change control:</strong> Any scope change requires written confirmation + impact assessment</li>
+                <li><strong>Escalation protocol:</strong> Define who to call when issues arise — don't wait</li>
+                <li><strong>Client education:</strong> Brief new clients on research process realities upfront</li>
+                <li><strong>Backup vendors:</strong> Always have a secondary panel/recruitment vendor on standby</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tip-box" style="border-left-color:var(--success);">
+            <i class="fas fa-star" style="color:var(--success);"></i>
+            <p><strong>The PM Golden Rule:</strong> Communicate early and often about problems. A client who discovers an issue <em>before</em> it becomes a crisis will forgive and work with you. A client who discovers a problem in the final report will not. Bad news doesn't improve with age — surface it immediately with a proposed solution already prepared.</p>
+          </div>
+        </div>
+
+      </main>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-icon"><i class="fas fa-chart-pie"></i></span>
+          <div class="logo-text">
+            <span class="logo-main">ResearchPro</span>
+            <span class="logo-sub">HUB</span>
+          </div>
+        </a>
+        <p>The exclusive knowledge platform for market research professionals worldwide.</p>
+        <div class="footer-badges">
+          <span class="badge-item">ESOMAR Member</span>
+          <span class="badge-item">MRS Certified</span>
+          <span class="badge-item">ISO 20252</span>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Research Methods</h5>
+        <ul>
+          <li><a href="quantitative.html">Quantitative Research</a></li>
+          <li><a href="qualitative.html">Qualitative Research</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Guidelines</h5>
+        <ul>
+          <li><a href="project-management.html">Project Management</a></li>
+          <li><a href="data-collection.html">Data Collection</a></li>
+          <li><a href="tools-techniques.html">Tools & Techniques</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Standards</h5>
+        <ul>
+          <li><a href="#">ESOMAR</a></li>
+          <li><a href="#">MRS (UK)</a></li>
+          <li><a href="#">ISO 20252</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 ResearchPro Hub. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

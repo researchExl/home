@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Qualitative Research | ResearchPro Hub</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <span><i class="fas fa-envelope"></i> info@researchprohub.com</span>
+    <span><i class="fas fa-phone"></i> +1 (800) 555-RESEARCH</span>
+    <span class="topbar-badge"><i class="fas fa-shield-alt"></i> Trusted by 3,500+ Research Firms Worldwide</span>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<header class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="logo">
+      <span class="logo-icon"><i class="fas fa-chart-pie"></i></span>
+      <div class="logo-text">
+        <span class="logo-main">ResearchPro</span>
+        <span class="logo-sub">HUB</span>
+      </div>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-link">Home</a>
+      <div class="nav-dropdown">
+        <a href="#" class="nav-link active dropdown-toggle">Research Methods <i class="fas fa-chevron-down"></i></a>
+        <div class="dropdown-menu">
+          <a href="quantitative.html"><i class="fas fa-chart-bar"></i> Quantitative Research</a>
+          <a href="qualitative.html"><i class="fas fa-comments"></i> Qualitative Research</a>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <a href="#" class="nav-link dropdown-toggle">Guidelines <i class="fas fa-chevron-down"></i></a>
+        <div class="dropdown-menu">
+          <a href="project-management.html"><i class="fas fa-tasks"></i> Project Management</a>
+          <a href="data-collection.html"><i class="fas fa-database"></i> Data Collection & Questionnaire</a>
+          <a href="tools-techniques.html"><i class="fas fa-tools"></i> Tools & Techniques</a>
+        </div>
+      </div>
+      <a href="index.html#resources" class="nav-link">Resources</a>
+      <a href="index.html#contact" class="nav-link">Contact</a>
+    </nav>
+    <button class="nav-cta" onclick="window.location.href='quantitative.html'">Quantitative <i class="fas fa-arrow-right"></i></button>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- PAGE HERO -->
+<section class="page-hero" style="background:linear-gradient(135deg,#0f172a 0%,#2e1065 50%,#4c1d95 100%);">
+  <div class="container">
+    <div class="page-hero-breadcrumb">
+      <a href="index.html">Home</a> <i class="fas fa-chevron-right"></i>
+      <span>Qualitative Research</span>
+    </div>
+    <span class="section-tag" style="color:#c4b5fd;background:rgba(139,92,246,0.2);"><i class="fas fa-comments"></i> Qualitative Research</span>
+    <h1>Qualitative Research<br/>Complete Framework</h1>
+    <p>Master the craft of human-centered inquiry. Focus groups, in-depth interviews, ethnography, discussion guides, and thematic analysis — the complete guide for qualitative researchers.</p>
+  </div>
+</section>
+
+<!-- PAGE BODY -->
+<section class="page-content">
+  <div class="container">
+    <div class="page-layout">
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+        <h5>On This Page</h5>
+        <nav class="sidebar-nav">
+          <a href="#overview" class="active"><i class="fas fa-circle-info"></i> Overview</a>
+          <a href="#focus-groups"><i class="fas fa-users"></i> Focus Groups</a>
+          <a href="#idi"><i class="fas fa-user"></i> In-Depth Interviews</a>
+          <a href="#ethnography"><i class="fas fa-binoculars"></i> Ethnography</a>
+          <a href="#discussion-guide"><i class="fas fa-file-alt"></i> Discussion Guides</a>
+          <a href="#analysis"><i class="fas fa-tag"></i> Analysis & Coding</a>
+          <a href="#online-qual"><i class="fas fa-laptop"></i> Online Qualitative</a>
+          <a href="#reporting"><i class="fas fa-file-chart-line"></i> Reporting</a>
+        </nav>
+        <br/>
+        <div style="background:rgba(139,92,246,0.06);border-radius:10px;padding:16px;border:1px solid rgba(139,92,246,0.15);">
+          <p style="font-size:0.8rem;font-weight:700;color:var(--accent);margin-bottom:8px;">Quick Links</p>
+          <a href="quantitative.html" style="font-size:0.82rem;color:var(--mid);display:block;padding:4px 0;text-decoration:none;">→ Quantitative Research</a>
+          <a href="data-collection.html" style="font-size:0.82rem;color:var(--mid);display:block;padding:4px 0;text-decoration:none;">→ Discussion Guide Builder</a>
+          <a href="tools-techniques.html" style="font-size:0.82rem;color:var(--mid);display:block;padding:4px 0;text-decoration:none;">→ Qualitative Tools</a>
+        </div>
+      </aside>
+
+      <!-- MAIN CONTENT -->
+      <main>
+
+        <!-- OVERVIEW -->
+        <div class="content-section" data-section="overview" id="overview">
+          <h2><i class="fas fa-circle-info"></i> What is Qualitative Research?</h2>
+          <div class="content-divider" style="background:linear-gradient(135deg,var(--accent),var(--primary));"></div>
+          <p class="subtitle">Qualitative research explores the "why" and "how" behind human behavior, attitudes, and motivations through rich, non-numerical data collection and interpretive analysis.</p>
+
+          <div class="info-cards cols-3">
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(139,92,246,0.1);color:var(--accent);"><i class="fas fa-search"></i></div>
+                <h4>When to Use Qualitative</h4>
+              </div>
+              <p>Best when the research question requires exploration, hypothesis generation, or deep contextual understanding that numbers can't provide.</p>
+              <ul>
+                <li>Exploring a new market or category</li>
+                <li>Understanding purchase motivations</li>
+                <li>Developing new product concepts</li>
+                <li>Testing communication messaging</li>
+                <li>Mapping the customer journey</li>
+                <li>Explaining unexpected quantitative findings</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(16,185,129,0.1);color:var(--success);"><i class="fas fa-gem"></i></div>
+                <h4>Unique Strengths</h4>
+              </div>
+              <p>Qualitative research reveals the nuance, context, and emotional drivers that quantitative surveys simply cannot capture.</p>
+              <ul>
+                <li>Captures spontaneous, unprompted responses</li>
+                <li>Flexible — can follow unexpected findings</li>
+                <li>Rich in context and emotion</li>
+                <li>Generates hypotheses for quant testing</li>
+                <li>Reveals language consumers use</li>
+                <li>Surfaces unconscious motivations</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(245,158,11,0.1);color:var(--warning);"><i class="fas fa-balance-scale"></i></div>
+                <h4>Key Considerations</h4>
+              </div>
+              <p>Understanding limitations enables researchers to design studies that appropriately scope and caveat qualitative findings.</p>
+              <ul>
+                <li>Not statistically projectable</li>
+                <li>Small samples; sample size is not the goal</li>
+                <li>Researcher bias can influence findings</li>
+                <li>Group dynamics can suppress individual views</li>
+                <li>Requires skilled moderators/interviewers</li>
+                <li>Analysis is time-intensive</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Qual Methods Overview -->
+          <div class="data-table-wrap" style="margin-top:24px;">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Method</th>
+                  <th>Format</th>
+                  <th>Typical Size</th>
+                  <th>Duration</th>
+                  <th>Best Application</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Focus Group</strong></td>
+                  <td>Group discussion, moderated</td>
+                  <td>6–10 per group</td>
+                  <td>90–120 min</td>
+                  <td>Concept testing, brand perception, message testing</td>
+                </tr>
+                <tr>
+                  <td><strong>Mini Focus Group</strong></td>
+                  <td>Smaller group, more intimate</td>
+                  <td>4–6 per group</td>
+                  <td>90 min</td>
+                  <td>Sensitive topics, niche audiences, B2B</td>
+                </tr>
+                <tr>
+                  <td><strong>In-Depth Interview (IDI)</strong></td>
+                  <td>One-on-one interview</td>
+                  <td>1 per session</td>
+                  <td>45–90 min</td>
+                  <td>Executive research, sensitive topics, complex journeys</td>
+                </tr>
+                <tr>
+                  <td><strong>Ethnography / Observation</strong></td>
+                  <td>Field observation in natural context</td>
+                  <td>8–20 participants</td>
+                  <td>Hours to days</td>
+                  <td>Shopper behavior, UX, product usage in-home</td>
+                </tr>
+                <tr>
+                  <td><strong>Online Focus Group (OFG)</strong></td>
+                  <td>Video-based group discussion</td>
+                  <td>5–8 per group</td>
+                  <td>60–90 min</td>
+                  <td>Geographically dispersed, global research</td>
+                </tr>
+                <tr>
+                  <td><strong>Online Bulletin Board (OBB)</strong></td>
+                  <td>Asynchronous online discussion</td>
+                  <td>15–40 participants</td>
+                  <td>3–7 days</td>
+                  <td>Diary studies, in-home usage, extended exploration</td>
+                </tr>
+                <tr>
+                  <td><strong>Cognitive Interviewing</strong></td>
+                  <td>Survey pre-testing method</td>
+                  <td>8–12 participants</td>
+                  <td>45–60 min</td>
+                  <td>Questionnaire design validation, instrument testing</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- FOCUS GROUPS -->
+        <div class="content-section" data-section="focus-groups" id="focus-groups">
+          <h2><i class="fas fa-users"></i> Focus Groups: Best Practices</h2>
+          <div class="content-divider" style="background:linear-gradient(135deg,var(--accent),var(--primary));"></div>
+          <p class="subtitle">Focus groups are the most widely used qualitative research method. Their power lies in group dynamics — how ideas build, evolve, and are challenged by other participants.</p>
+
+          <div class="info-cards cols-2">
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(139,92,246,0.1);color:var(--accent);"><i class="fas fa-cogs"></i></div>
+                <h4>Planning & Recruitment</h4>
+              </div>
+              <ul>
+                <li><strong>Screening criteria:</strong> Define precise qualification criteria before designing screener</li>
+                <li><strong>Recruitment:</strong> Over-recruit by 20–25% to manage no-shows (invite 10–12 for n=8 target)</li>
+                <li><strong>Homogeneity:</strong> Group similar participants together (demographics, life stage) to encourage disclosure</li>
+                <li><strong>Avoid:</strong> Acquaintances, colleagues, or family in same group</li>
+                <li><strong>Incentives:</strong> Appropriate incentive for target — B2B professionals command significantly higher honoraria</li>
+                <li><strong>Notification:</strong> Confirm 48 hrs before, again morning of session</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(79,70,229,0.1);color:var(--primary);"><i class="fas fa-microphone"></i></div>
+                <h4>Moderation Techniques</h4>
+              </div>
+              <ul>
+                <li><strong>Projective techniques:</strong> Brand personification, metaphor elicitation, collage/photo-sort</li>
+                <li><strong>Laddering:</strong> "Why is that important to you?" — revealing underlying values</li>
+                <li><strong>Rotating chairs:</strong> Different participants lead each topic to surface varied perspectives</li>
+                <li><strong>Thunderball:</strong> Round-robin quick responses before group discussion</li>
+                <li><strong>Managing dominant speakers:</strong> Redirect ("Great point. Let's hear from others…")</li>
+                <li><strong>Handling quiet participants:</strong> Direct invitation ("Sarah, what's your take on this?")</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="info-card" style="margin-top:20px;background:linear-gradient(135deg,rgba(139,92,246,0.04),rgba(79,70,229,0.04));border:1px solid rgba(139,92,246,0.15);">
+            <h4 style="margin-bottom:16px;"><i class="fas fa-clock" style="color:var(--accent);margin-right:8px;"></i> Focus Group: Typical Session Flow (120 minutes)</h4>
+            <div class="progress-bars">
+              <div class="progress-item">
+                <div class="progress-label"><span>Welcome & Ground Rules</span><span>5 min</span></div>
+                <div class="progress-track"><div class="progress-fill" style="width:4%;background:var(--primary);"></div></div>
+              </div>
+              <div class="progress-item">
+                <div class="progress-label"><span>Warm-up / Introductions</span><span>10 min</span></div>
+                <div class="progress-track"><div class="progress-fill" style="width:8%;background:#7c3aed;"></div></div>
+              </div>
+              <div class="progress-item">
+                <div class="progress-label"><span>Category/Brand Exploration</span><span>25 min</span></div>
+                <div class="progress-track"><div class="progress-fill" style="width:21%;background:var(--accent);"></div></div>
+              </div>
+              <div class="progress-item">
+                <div class="progress-label"><span>Core Research Topics</span><span>50 min</span></div>
+                <div class="progress-track"><div class="progress-fill" style="width:42%;background:var(--secondary);"></div></div>
+              </div>
+              <div class="progress-item">
+                <div class="progress-label"><span>Stimulus Evaluation</span><span>20 min</span></div>
+                <div class="progress-track"><div class="progress-fill" style="width:17%;background:var(--success);"></div></div>
+              </div>
+              <div class="progress-item">
+                <div class="progress-label"><span>Summary & Closing</span><span>10 min</span></div>
+                <div class="progress-track"><div class="progress-fill" style="width:8%;background:var(--warning);"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tip-box" style="margin-top:16px;border-left-color:var(--accent);">
+            <i class="fas fa-lightbulb" style="color:var(--accent);"></i>
+            <p><strong>Moderator Tip:</strong> Never react visibly to responses (nod, frown, or show surprise). Maintain a "poker face" at all times. Any non-verbal reaction from the moderator will influence subsequent responses from other participants.</p>
+          </div>
+        </div>
+
+        <!-- IDI -->
+        <div class="content-section" data-section="idi" id="idi">
+          <h2><i class="fas fa-user"></i> In-Depth Interviews (IDI)</h2>
+          <div class="content-divider" style="background:linear-gradient(135deg,var(--accent),var(--primary));"></div>
+          <p class="subtitle">IDIs allow researchers to explore individual experiences, journeys, and opinions in depth without the influence of group dynamics.</p>
+
+          <div class="info-cards cols-3">
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(139,92,246,0.1);color:var(--accent);"><i class="fas fa-user-tie"></i></div>
+                <h4>Best Use Cases</h4>
+              </div>
+              <ul>
+                <li>B2B professional audiences</li>
+                <li>Sensitive or personal topics</li>
+                <li>Complex decision journeys</li>
+                <li>High-value customer segments</li>
+                <li>Expert/opinion leader research</li>
+                <li>Post-usage product evaluation</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(6,182,212,0.1);color:var(--secondary);"><i class="fas fa-stream"></i></div>
+                <h4>Interview Styles</h4>
+              </div>
+              <ul>
+                <li><strong>Structured:</strong> Fixed question order (more quantitative-like)</li>
+                <li><strong>Semi-structured:</strong> Guide with probes; most common</li>
+                <li><strong>Unstructured:</strong> Narrative/open conversation; exploratory</li>
+                <li><strong>Phenomenological:</strong> Focus on lived experience</li>
+                <li><strong>Life history:</strong> Chronological personal narrative</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(16,185,129,0.1);color:var(--success);"><i class="fas fa-question-circle"></i></div>
+                <h4>Probing Techniques</h4>
+              </div>
+              <ul>
+                <li><strong>Silent probe:</strong> Comfortable pause to encourage more</li>
+                <li><strong>Echo probe:</strong> Repeat last words with rising intonation</li>
+                <li><strong>Elaboration probe:</strong> "Can you tell me more about that?"</li>
+                <li><strong>Clarification:</strong> "What do you mean by X?"</li>
+                <li><strong>Contrast probe:</strong> "How is that different from Y?"</li>
+                <li><strong>Hypothetical:</strong> "If you could change one thing…"</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- ETHNOGRAPHY -->
+        <div class="content-section" data-section="ethnography" id="ethnography">
+          <h2><i class="fas fa-binoculars"></i> Ethnography & Observational Research</h2>
+          <div class="content-divider" style="background:linear-gradient(135deg,var(--accent),var(--primary));"></div>
+          <p class="subtitle">Ethnography studies participants in their natural context, observing real behavior rather than relying on self-reported recall — the most powerful method for uncovering unmet needs.</p>
+
+          <div class="info-cards cols-2">
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(245,158,11,0.1);color:var(--warning);"><i class="fas fa-home"></i></div>
+                <h4>Ethnographic Methods</h4>
+              </div>
+              <ul>
+                <li><strong>In-home ethnography:</strong> Observe product use in participants' homes</li>
+                <li><strong>Shop-alongs:</strong> Accompany shoppers through retail environment</li>
+                <li><strong>Contextual inquiry:</strong> Observe + interview simultaneously</li>
+                <li><strong>Video diaries:</strong> Participants self-record behavior over time</li>
+                <li><strong>Mobile ethnography:</strong> Smartphone-based moment capture</li>
+                <li><strong>Netnography:</strong> Observational research in online communities</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(16,185,129,0.1);color:var(--success);"><i class="fas fa-clipboard-list"></i></div>
+                <h4>What to Observe & Record</h4>
+              </div>
+              <ul>
+                <li><strong>Actions:</strong> Exactly what the participant does, in sequence</li>
+                <li><strong>Environment:</strong> Physical setting, context, other people</li>
+                <li><strong>Objects:</strong> Products used, where they are stored, their condition</li>
+                <li><strong>Language:</strong> Words used spontaneously about the category</li>
+                <li><strong>Emotions:</strong> Non-verbal expressions, hesitation, delight</li>
+                <li><strong>Workarounds:</strong> Improvised solutions = unmet needs</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- DISCUSSION GUIDE -->
+        <div class="content-section" data-section="discussion-guide" id="discussion-guide">
+          <h2><i class="fas fa-file-alt"></i> Discussion Guide Design</h2>
+          <div class="content-divider" style="background:linear-gradient(135deg,var(--accent),var(--primary));"></div>
+          <p class="subtitle">The discussion guide is the moderator's roadmap — structured enough to ensure coverage, flexible enough to follow unexpected insights.</p>
+
+          <div class="tip-box" style="border-left-color:var(--accent);">
+            <i class="fas fa-exclamation-circle" style="color:var(--accent);"></i>
+            <p><strong>Golden Rule:</strong> A discussion guide is NOT a questionnaire. It's a conversation outline. Questions should be open-ended, non-leading, and allow for natural conversation flow. Avoid "Do you think X is important?" — instead ask "How would you describe the ideal X?"</p>
+          </div>
+
+          <div class="info-cards cols-2" style="margin-top:20px;">
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(139,92,246,0.1);color:var(--accent);"><i class="fas fa-layer-group"></i></div>
+                <h4>Discussion Guide Structure</h4>
+              </div>
+              <ul>
+                <li><strong>Section 1 — Welcome (5 min):</strong> Introductions, ground rules, recording consent, no right/wrong answers</li>
+                <li><strong>Section 2 — Warm-up (10 min):</strong> Easy, non-threatening questions to build rapport ("Tell us a bit about yourself…")</li>
+                <li><strong>Section 3 — Category Exploration (20 min):</strong> Broad category attitudes, behaviors, and context before introducing brand</li>
+                <li><strong>Section 4 — Core Objectives (40–60 min):</strong> Primary research topics with probes and stimulus evaluation</li>
+                <li><strong>Section 5 — Summary (10 min):</strong> "If you could change one thing…", any final thoughts, participant prioritization</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(79,70,229,0.1);color:var(--primary);"><i class="fas fa-pen-fancy"></i></div>
+                <h4>Writing Effective Questions</h4>
+              </div>
+              <ul>
+                <li><strong>Open-ended:</strong> Start with "What," "How," "Tell me about," "Describe"</li>
+                <li><strong>Non-leading:</strong> Never suggest the desired answer in the question</li>
+                <li><strong>Funnel structure:</strong> Broad → specific; general → specific brand</li>
+                <li><strong>One concept per question:</strong> Avoid double-barreled questions</li>
+                <li><strong>Include probes:</strong> Every key topic needs 2–3 follow-up probes</li>
+                <li><strong>Timing estimates:</strong> Annotate guide with target time per section</li>
+                <li><strong>Moderator notes:</strong> Include instructions in [brackets] for clarity</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Sample Discussion Guide -->
+          <div class="info-card" style="margin-top:20px;background:var(--lighter);border:2px dashed rgba(139,92,246,0.3);">
+            <h4 style="margin-bottom:16px;color:var(--accent);"><i class="fas fa-file-code" style="margin-right:8px;"></i> Sample Discussion Guide Template (Focus Group)</h4>
+            <div style="font-size:0.85rem;line-height:1.9;color:var(--dark-3);">
+              <p><strong style="color:var(--accent);">PROJECT:</strong> Brand Perception Study — [Category]</p>
+              <p><strong style="color:var(--accent);">AUDIENCE:</strong> [Define target participant profile]</p>
+              <p><strong style="color:var(--accent);">DURATION:</strong> 90–120 minutes</p>
+              <br/>
+              <p><strong>SECTION 1: WELCOME & INTRODUCTIONS (5 min)</strong></p>
+              <p style="margin-left:16px;">— Thank participants, introduce observers/recording<br/>
+              — "There are no right or wrong answers — we want your honest opinions"<br/>
+              — Obtain recording consent, mobile phones silenced<br/>
+              — Quick name introductions around the room</p>
+              <br/>
+              <p><strong>SECTION 2: WARM-UP (10 min)</strong></p>
+              <p style="margin-left:16px;">Q1: "Let's start with a quick warm-up. Tell us your name, what you do, and one word to describe [CATEGORY]."<br/>
+              Q2: "When did you last [category behavior]? Walk us through what happened."</p>
+              <br/>
+              <p><strong>SECTION 3: CATEGORY EXPLORATION (25 min)</strong></p>
+              <p style="margin-left:16px;">Q3: "Think about [category]. What comes to mind?"<br/>
+              <em style="color:var(--mid);">Probe: What else? How does that make you feel? Why is that?</em><br/>
+              Q4: "What matters most to you when choosing [category]?"<br/>
+              <em style="color:var(--mid);">Probe: Has that always been the case? What changed?</em><br/>
+              Q5: "Walk me through how you typically [make purchase/use product]."</p>
+              <br/>
+              <p><strong>SECTION 4: BRAND / STIMULUS EVALUATION (50 min)</strong></p>
+              <p style="margin-left:16px;">[MODERATOR: Show stimulus — maintain consistent order/randomization]<br/>
+              Q6: "What's your immediate reaction when you see this?"<br/>
+              Q7: "What does this tell you about the brand/product?"<br/>
+              Q8: "Who do you think this is made for? Describe the person."<br/>
+              Q9: "If this brand/product were a person, how would you describe them?"<br/>
+              <em style="color:var(--mid);">Probe: Personality, character, lifestyle, aspirations</em></p>
+              <br/>
+              <p><strong>SECTION 5: CLOSE (10 min)</strong></p>
+              <p style="margin-left:16px;">Q10: "If you could change ONE thing about [brand/product/experience], what would it be and why?"<br/>
+              Q11: "Is there anything important about [topic] that we haven't discussed?"<br/>
+              — Thank participants, confirm incentives, debrief if needed</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ANALYSIS -->
+        <div class="content-section" data-section="analysis" id="analysis">
+          <h2><i class="fas fa-tag"></i> Qualitative Analysis & Coding</h2>
+          <div class="content-divider" style="background:linear-gradient(135deg,var(--accent),var(--primary));"></div>
+          <p class="subtitle">Rigorous analysis transforms raw qualitative data into structured, actionable insights. The process requires both systematic methodology and interpretive skill.</p>
+
+          <div class="accordion">
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <span><i class="fas fa-tags" style="color:var(--accent);margin-right:8px;"></i> Thematic Analysis (Braun & Clarke Framework)</span>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="accordion-body">
+                <div class="accordion-body-inner">
+                  <p>The most widely used approach in commercial qualitative research. A 6-phase systematic process for identifying and interpreting patterns in data.</p>
+                  <ul>
+                    <li><strong>Phase 1 — Familiarization:</strong> Read/re-read transcripts, note initial impressions</li>
+                    <li><strong>Phase 2 — Initial Coding:</strong> Generate codes for all meaningful data segments (use NVivo, ATLAS.ti, or manual coding)</li>
+                    <li><strong>Phase 3 — Theme Search:</strong> Cluster related codes into potential themes</li>
+                    <li><strong>Phase 4 — Theme Review:</strong> Validate themes against data set, merge/split as needed</li>
+                    <li><strong>Phase 5 — Define & Name:</strong> Write clear theme definitions, identify "essence" of each theme</li>
+                    <li><strong>Phase 6 — Write-up:</strong> Craft narrative with supporting verbatim quotes</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <span><i class="fas fa-sitemap" style="color:var(--accent);margin-right:8px;"></i> Framework Analysis</span>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="accordion-body">
+                <div class="accordion-body-inner">
+                  <p>A matrix-based analytical approach ideal for comparative analysis across multiple respondents or groups. Originally developed by the UK's National Centre for Social Research.</p>
+                  <ul>
+                    <li>Create a matrix with participants as rows, themes as columns</li>
+                    <li>Summarize each participant's key comments per theme in cells</li>
+                    <li>Enables systematic cross-case and within-case comparison</li>
+                    <li>Particularly useful for multi-audience, multi-geography studies</li>
+                    <li>Can be conducted in Excel or NVivo matrix nodes</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <span><i class="fas fa-project-diagram" style="color:var(--accent);margin-right:8px;"></i> Grounded Theory</span>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="accordion-body">
+                <div class="accordion-body-inner">
+                  <p>An inductive approach where theory is built from data rather than testing existing hypotheses. Ideal for truly exploratory studies where little is known about the phenomenon.</p>
+                  <ul>
+                    <li>Open coding → Axial coding → Selective coding</li>
+                    <li>Constant comparative method — continuously compare new data to emerging theory</li>
+                    <li>Theoretical sampling: Continue data collection until theoretical saturation</li>
+                    <li>Memo writing: Document analytical thinking and decisions throughout</li>
+                    <li>Less commonly used in commercial research due to time requirements</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <span><i class="fas fa-robot" style="color:var(--accent);margin-right:8px;"></i> AI-Assisted Qualitative Analysis</span>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="accordion-body">
+                <div class="accordion-body-inner">
+                  <p>AI tools are transforming qual analysis speed and scale, but human interpretation remains essential for nuanced, contextually valid insights.</p>
+                  <ul>
+                    <li><strong>Transcript analysis:</strong> Auto-transcription + sentiment scoring (Otter.ai, Rev, Trint)</li>
+                    <li><strong>Code suggestion:</strong> AI-suggested codes reviewed and refined by analysts (NVivo AI features)</li>
+                    <li><strong>Theme clustering:</strong> Large language models identify initial themes from bulk transcripts</li>
+                    <li><strong>Verbatim selection:</strong> AI surfaces the most representative quotes per theme</li>
+                    <li><strong>Caution:</strong> AI cannot understand subtext, irony, cultural context, or non-verbal cues</li>
+                    <li><strong>Best practice:</strong> Use AI for efficiency in phase 1–3, human analysts for phase 4–6</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ONLINE QUAL -->
+        <div class="content-section" data-section="online-qual" id="online-qual">
+          <h2><i class="fas fa-laptop"></i> Online Qualitative Research</h2>
+          <div class="content-divider" style="background:linear-gradient(135deg,var(--accent),var(--primary));"></div>
+          <p class="subtitle">Digital qualitative methods have expanded research possibilities — enabling access to geographically dispersed audiences and capturing "in-the-moment" natural behavior.</p>
+
+          <div class="info-cards cols-2">
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(6,182,212,0.1);color:var(--secondary);"><i class="fas fa-video"></i></div>
+                <h4>Online Focus Groups (OFG)</h4>
+              </div>
+              <p>Live, moderated video-based group discussions using platforms like Zoom, Microsoft Teams, or dedicated tools like Recollective, QualBoard, or FocusVision.</p>
+              <ul>
+                <li>Groups of 5–8 (smaller than in-person due to engagement challenges)</li>
+                <li>Record with consent for later analysis</li>
+                <li>Screen-sharing for stimulus evaluation</li>
+                <li>Digital whiteboards (Miro, Mural) for exercises</li>
+                <li>Breakout rooms for smaller group moments</li>
+                <li>Live backroom streaming for client observation</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(245,158,11,0.1);color:var(--warning);"><i class="fas fa-comments"></i></div>
+                <h4>Online Bulletin Boards (OBB)</h4>
+              </div>
+              <p>Asynchronous discussion forum where participants contribute over 3–7 days, allowing thoughtful responses and "in-the-moment" documentation of real behavior.</p>
+              <ul>
+                <li>25–40 participants typical (more than FG)</li>
+                <li>Daily activities: video diaries, image uploads, polls, discussions</li>
+                <li>Participants engage on their own schedule</li>
+                <li>Ideal for diary studies, in-home research, journey mapping</li>
+                <li>Rich multimedia data: photos, videos, audio from participants</li>
+                <li>Platforms: Recollective, Qual360, Indeemo, Discuss.io</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- REPORTING -->
+        <div class="content-section" data-section="reporting" id="reporting">
+          <h2><i class="fas fa-file-chart-line"></i> Qualitative Reporting Best Practices</h2>
+          <div class="content-divider" style="background:linear-gradient(135deg,var(--accent),var(--primary));"></div>
+          <p class="subtitle">Qualitative reports must translate rich, complex human stories into clear, compelling, and actionable insights for business decision-makers.</p>
+
+          <div class="info-cards cols-3">
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(139,92,246,0.1);color:var(--accent);"><i class="fas fa-quote-left"></i></div>
+                <h4>Using Verbatim Quotes</h4>
+              </div>
+              <ul>
+                <li>Every key finding needs at least one powerful verbatim</li>
+                <li>Select quotes that are vivid, emotionally resonant, and represent the theme</li>
+                <li>Anonymize quotes — use only "Female, 35–45, Segment A"</li>
+                <li>Don't "cherry-pick" — note if a view was minority/majority</li>
+                <li>Use ellipses (...) to shorten, never alter meaning</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(79,70,229,0.1);color:var(--primary);"><i class="fas fa-chart-pie"></i></div>
+                <h4>Visualizing Qualitative Data</h4>
+              </div>
+              <ul>
+                <li>Journey maps: Customer experience visualization</li>
+                <li>Affinity diagrams: Clustered insight themes</li>
+                <li>Perceptual maps: Brand positioning (derived from qual)</li>
+                <li>Persona profiles: Composite character representations</li>
+                <li>Word clouds: Frequency of spontaneous language</li>
+                <li>Framework maps: Conceptual relationship diagrams</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <div class="info-card-icon" style="background:rgba(16,185,129,0.1);color:var(--success);"><i class="fas fa-lightbulb"></i></div>
+                <h4>Generating Insights</h4>
+              </div>
+              <ul>
+                <li>"So what?" test: Every finding must have a clear implication</li>
+                <li>Distinguish observation from insight: What you heard vs. what it means</li>
+                <li>Business implication: How should the client act on this?</li>
+                <li>Minority views matter: Flag them — they may be emerging trends</li>
+                <li>Tension map: What participants say vs. what they do</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tip-box" style="border-left-color:var(--accent);">
+            <i class="fas fa-star" style="color:var(--accent);"></i>
+            <p><strong>The Insight Equation:</strong> <em>Observation</em> + <em>Tension / Unmet Need</em> + <em>Business Implication</em> = A True Insight. "People say they want healthy food but keep buying comfort food" is an observation. The insight is the underlying tension and what the brand should do about it.</p>
+          </div>
+        </div>
+
+      </main>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-icon"><i class="fas fa-chart-pie"></i></span>
+          <div class="logo-text">
+            <span class="logo-main">ResearchPro</span>
+            <span class="logo-sub">HUB</span>
+          </div>
+        </a>
+        <p>The exclusive knowledge platform for market research professionals and survey companies worldwide.</p>
+        <div class="footer-badges">
+          <span class="badge-item">ESOMAR Member</span>
+          <span class="badge-item">MRS Certified</span>
+          <span class="badge-item">ISO 20252</span>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Research Methods</h5>
+        <ul>
+          <li><a href="quantitative.html">Quantitative Research</a></li>
+          <li><a href="qualitative.html">Qualitative Research</a></li>
+          <li><a href="data-collection.html">Survey Design</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Guidelines</h5>
+        <ul>
+          <li><a href="project-management.html">Project Management</a></li>
+          <li><a href="data-collection.html">Data Collection</a></li>
+          <li><a href="tools-techniques.html">Tools & Techniques</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Standards</h5>
+        <ul>
+          <li><a href="#">ESOMAR</a></li>
+          <li><a href="#">MRS (UK)</a></li>
+          <li><a href="#">ISO 20252</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 ResearchPro Hub. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
